@@ -1,0 +1,790 @@
+slug,company_name,founder,sector,season,episode,description,ask_amount_lakhs,ask_equity_pct,ask_valuation_cr,deal_amount_lakhs,deal_equity_pct,deal_valuation_cr,deal_debt_lakhs,deal_status,current_status,website
+bluepinefoods,BluePineFoods,Pitch #1,Food,1,1,Frozen Momos,50.0,5.0,1000.0,75.0,16.0,469.0,,deal,operating,https://bluepinefoods.com/
+boozscooters,BoozScooters,Pitch #2,Automotive,1,1,Renting e-bike for mobility in private spaces,40.0,15.0,267.0,40.0,50.0,80.0,,deal,operating,https://www.boozup.net/
+heartupmysleeves,HeartUpMySleeves,Pitch #3,Fashion & Beauty,1,1,Detachable Sleeves,25.0,10.0,250.0,25.0,30.0,83.0,,deal,operating,https://heartupmysleeves.com/
+tagzfoods,TagzFoods,Pitch #4,Food,1,2,Healthy Potato Chips Snacks,70.0,1.0,7000.0,70.0,2.75,2545.0,,deal,operating,https://tagzfoods.com/
+headandheart,HeadAndHeart,Pitch #5,Education,1,2,Brain Development Course,50.0,5.0,1000.0,,,,,no_deal,operating,https://thehnh.in/
+agritourism,Agritourism,Pitch #6,Agriculture,1,2,Tourism,50.0,5.0,1000.0,,,,,no_deal,operating,https://www.agritourism.in/
+qzenselabs,qZenseLabs,Pitch #7,Food,1,3,Food Freshness Detector,100.0,0.25,40000.0,,,,,counter,operating,https://www.qzense.com/
+peeschute,Peeschute,Pitch #8,Fashion & Beauty,1,3,Disposable Urine Bag,75.0,4.0,1875.0,75.0,6.0,1250.0,,deal,operating,https://www.peeschute.com/
+nocd,NOCD,Pitch #9,Food,1,3,Energy Drink,50.0,2.0,2500.0,20.0,15.0,133.0,30.0,deal,operating,https://www.jouleshealth.com/
+cosiq,CosIQ,Pitch #10,Fashion & Beauty,1,4,Intelligent Skincare,50.0,7.5,667.0,50.0,25.0,200.0,,deal,operating,https://mycosiq.com/
+jhajiachaar,JhaJiAchaar,Pitch #11,Food,1,4,Pickle,50.0,10.0,500.0,56.6,5.62,1007.0,,deal,operating,https://www.jhajistore.com/
+bummer,Bummer,Pitch #12,Fashion & Beauty,1,4,Underwear,75.0,4.0,1875.0,75.0,7.5,1000.0,,deal,operating,https://bummer.in/
+revampmoto,RevampMoto,Pitch #13,Automotive,1,5,E-Bike Mitra bud-e RM,100.0,1.0,10000.0,100.0,1.5,6667.0,,deal,operating,https://www.revampmoto.in/
+hungryhead,HungryHead,Pitch #14,Food,1,5,Restaurant serving 80 types of Maggi,50.0,5.0,1000.0,,,,,no_deal,operating,http://www.hungryhead.co.in/
+shrawaniengineers,ShrawaniEngineers,Pitch #15,Fashion & Beauty,1,5,Belly Button Shaper,20.0,10.0,200.0,,,,,no_deal,operating,https://www.shrawaniengineers.com/
+skippiicepops,SkippiIcePops,Pitch #16,Food,1,6,Ice-Pops,45.0,5.0,900.0,100.0,15.0,667.0,,deal,operating,https://skippi.in/
+menstrupedia,Menstrupedia,Pitch #17,Education,1,6,Menstrual Awareness Comic,50.0,10.0,500.0,50.0,20.0,250.0,,deal,operating,https://www.menstrupedia.com/
+hecoll,Hecoll,Pitch #18,Fashion & Beauty,1,6,Pollution Resistant Fabric - Healthy Cover For All,100.0,1.0,10000.0,,,,,no_deal,operating,https://hecoll.com/
+raisingsuperstars,RaisingSuperstars,Pitch #19,Education,1,7,Child Development App,100.0,2.0,5000.0,100.0,4.0,2500.0,,deal,operating,https://raisingsuperstars.com/india-page
+torch-it,Torch-it,Pitch #20,Education,1,7,Gadgets for visually impaired people,75.0,1.0,7500.0,,,,,counter,operating,https://mytorchit.com/
+kavach,Kavach,Pitch #21,Education,1,7,Report bullying incidents,5.0,10.0,50.0,5.0,10.0,50.0,,deal,operating,https://antibullyingsquad.com/
+lakheerdeli,LaKheerDeli,Pitch #22,Food,1,7,Kheer in variety of flavors,50.0,7.5,667.0,,,,,counter,operating,https://lakheerdeli.com/
+beyondsnack,BeyondSnack,Pitch #23,Food,1,8,Kerala Banana Chips,50.0,2.5,2000.0,50.0,2.5,2000.0,,deal,operating,https://www.beyondsnack.in/
+vivalyfinnovations,VivalyfInnovations,Pitch #24,Health & Wellness,1,8,Easy Life Prickless Diabetes Testing Machine,56.0,7.5,747.0,56.0,33.33,168.0,,deal,operating,https://vivalyf.in/
+motionbreeze,MotionBreeze,Pitch #25,Automotive,1,8,Smart Electric Motorcycle,30.0,3.0,1000.0,30.0,6.0,500.0,,deal,operating,https://www.motionautomotive.in/
+altor,Altor,Pitch #26,Manufacturing,1,9,Smart Helmets,50.0,5.0,1000.0,50.0,7.0,714.0,,deal,operating,https://www.altorsmarthelmet.com/
+ariro,Ariro,Pitch #27,Manufacturing,1,9,Wooden Toys,50.0,2.5,2000.0,50.0,10.0,500.0,,deal,operating,https://arirotoys.com/
+kabirahandmad,KabiraHandmad,Pitch #28,Food,1,9,Healthy Edible Oils dairy products spices flour,100.0,5.0,2000.0,,,,,counter,operating,https://www.kabirafoods.com/
+nuutjob,Nuutjob,Pitch #29,Fashion & Beauty,1,10,Male Intimate Hygiene deo spray,25.0,5.0,500.0,25.0,20.0,125.0,,deal,operating,https://nuutjob.com/
+meatyour,Meatyour,Pitch #30,Food,1,10,Eggs,30.0,5.0,600.0,30.0,20.0,150.0,,deal,operating,https://meatyour.com/
+eventbeep,EventBeep,Pitch #31,Education,1,10,Student Community App EdTech,30.0,2.0,1500.0,30.0,3.0,1000.0,,deal,operating,https://www.eventbeep.com/
+gopals56,Gopal's56,Pitch #32,Food,1,11,Fiber Ice Cream,30000.0,25.0,120000.0,,,,,no_deal,operating,https://www.gopals56.in/
+arrcoatsurfacetextures,ARRCOATSurfaceTextures,Pitch #33,Manufacturing,1,11,Wall Building Surface Textures,50.0,5.0,1000.0,50.0,15.0,333.0,,deal,operating,https://www.arrcoat.com/
+farda,Farda,Pitch #34,Fashion & Beauty,1,11,Customised Streetwear,30.0,10.0,300.0,30.0,20.0,150.0,,deal,operating,https://fardaclothing.com/
+auli,Auli,Pitch #35,Fashion & Beauty,1,12,Ayurvedic Products Skincare Lifestyle,75.0,4.0,1875.0,75.0,15.0,500.0,,deal,operating,https://aulilifestyle.com/
+sweedesi,SweeDesi,Pitch #36,Food,1,12,Indian Sweets Online,40.0,3.0,1333.0,,,,,no_deal,operating,https://www.sweedesi.com/
+loka,LOKA,Pitch #37,Technology,1,12,Metaverse App,40.0,5.0,800.0,40.0,24.0,167.0,,deal,operating,https://www.lokaworld.app/
+annie,Annie,Pitch #38,Education,1,13,Thinkerbell labs Braille Literary Device,30.0,0.5,6000.0,105.0,3.0,3500.0,,deal,operating,https://www.thinkerbelllabs.com/annie
+carragreen,Carragreen,Pitch #39,Clean Tech,1,13,Eco-Friendly boxes,50.0,10.0,500.0,50.0,20.0,250.0,,deal,operating,https://carragreen.com/
+theyarnbazaar,TheYarnBazaar,Pitch #40,Manufacturing,1,13,Yarn-Trading App Online Marketplace for Yarn,50.0,2.0,2500.0,100.0,10.0,1000.0,,deal,operating,https://theyarnbazaar.com/
+therenalproject,TheRenalProject,Pitch #41,Health & Wellness,1,14,Home Dialysis Treatment,100.0,3.0,3333.0,100.0,6.0,1667.0,,deal,operating,https://www.therenalproject.com/
+morrikopurefoods,MorrikoPureFoods,Pitch #42,Food,1,14,Healthy Food Snacks Kamdhenu foods,100.0,3.0,3333.0,,,,,counter,operating,https://morrikopurefoods.com/
+goodgoodpiggy,GoodGoodPiggy,Pitch #43,Technology,1,14,Digital Piggy Bank,45.0,5.0,900.0,,,,,no_deal,operating,https://goodgoodpiggy.com/
+hammerlifestyle,HammerLifestyle,Pitch #44,Electronics,1,15,Smart Audio Products,30.0,3.0,1000.0,100.0,40.0,250.0,,deal,operating,https://hammeronline.in/
+pntrobotics,PNTRobotics,Pitch #45,Technology,1,15,Robotics and Automation Solutions,50.0,4.0,1250.0,25.0,25.0,100.0,25.0,deal,operating,https://pntsolutions.in/
+cocofit,Cocofit,Pitch #46,Food,1,15,Coconut based beverage franchise,5e-05,5.0,0.0,5e-05,5.0,0.0,,deal,operating,https://www.cocofit.in/
+bambooindia,BambooIndia,Pitch #47,Manufacturing,1,16,Bamboo Products,80.0,4.0,2000.0,50.0,3.5,1429.0,30.0,deal,operating,https://www.bambooindia.com/
+flyingfur,FlyingFur,Pitch #48,Pets,1,16,Dog pets Hygiene,75.0,7.0,1071.0,,,,,no_deal,operating,https://flyingfur.in/
+beyondwater,BeyondWater,Pitch #49,Food,1,16,Liquid Water Enhancer,75.0,4.0,1875.0,75.0,15.0,500.0,,deal,operating,https://drinkbeyond.co.in/
+letstry,Let'sTry,Pitch #50,Food,1,16,Healthy Snacks,45.0,2.0,2250.0,45.0,12.0,375.0,,deal,operating,https://www.letstryfoods.com/
+findyourkicksindia,FindYourKicksIndia,Pitch #51,Fashion & Beauty,1,17,Sneaker Resale,50.0,10.0,500.0,50.0,25.0,200.0,,deal,operating,https://findyourkicksindia.co/
+aasvidyalaya,AasVidyalaya,Pitch #52,Education,1,17,EdTech App,150.0,3.0,5000.0,150.0,15.0,1000.0,,deal,operating,https://www.aasvidyalaya.com/
+outbox,Outbox,Pitch #53,Business Services,1,17,Premium Surprise-Planning,50.0,5.0,1000.0,,,,,no_deal,operating,https://www.outboxsurprises.com/
+roadbounce,RoadBounce,Pitch #54,Technology,1,17,Pothole Detection Software and Data,80.0,10.0,800.0,80.0,20.0,400.0,,deal,operating,https://www.roadbounce.com/
+mommyskitchen,Mommy'sKitchen,Pitch #55,Food,1,18,Thin Crust Pizza,90.0,3.0,3000.0,,,,,no_deal,operating,https://mommys.kitchen/
+indiahempandco,IndiaHempandCo,Pitch #56,Food,1,18,Hemp Food Products,50.0,4.0,1250.0,,,,,counter,operating,https://www.indiahempandco.com/
+otua,Otua,Pitch #57,Automotive,1,18,Electric Auto Vehicle Dandera,100.0,1.0,10000.0,1.0,1.0,100.0,99.0,deal,operating,https://www.danderaelectric.com/
+anthyesti,Anthyesti,Pitch #58,Business Services,1,18,Funeral Service the last rites,50.0,2.5,2000.0,,,,,no_deal,operating,https://anthyesti.com/
+ethik,Ethik,Pitch #59,Manufacturing,1,19,Leather-free Shoes,15.0,5.0,300.0,,,,,no_deal,operating,https://www.ethik.in/
+westock,WeSTOCK,Pitch #60,Pets,1,19,Brainwired Livestock health monitoring AI pets ear tag,50.0,5.0,1000.0,60.0,10.0,600.0,,deal,operating,https://www.brainwired.in/
+ketoindia,KetoIndia,Pitch #61,Food,1,19,Customised Keto Diets for various Medical/Health issues,150.0,1.25,12000.0,,,,,counter,operating,https://www.ketoindia.fit/
+magiclock,Magiclock,Pitch #62,Electronics,1,19,LPG Cylinder lock,120.0,8.0,1500.0,,,,,no_deal,operating,http://www.magiclockdc.com/
+thestateplate,TheStatePlate,Pitch #63,Food,1,20,Delicacies,65.0,2.0,3250.0,40.0,3.0,1333.0,25.0,deal,operating,https://thestateplate.com/
+bakarmax,Bakarmax,Pitch #64,Technology,1,20,Comics & Animation,35.0,5.0,700.0,,,,,no_deal,operating,https://bakarmax.com/
+inacan,INACAN,Pitch #65,Food,1,20,Can Cocktails,50.0,2.0,2500.0,100.0,10.0,1000.0,,deal,operating,https://inacan.in/
+get-a-whey,Get-A-Whey,Pitch #66,Food,1,21,Sugar-Free Icecream,100.0,8.0,1250.0,100.0,15.0,667.0,,deal,operating,https://getawhey.in/
+sid07designs,Sid07Designs,Pitch #67,Electronics,1,21,Inventions,47.0,10.0,470.0,25.0,75.0,33.0,22.0,deal,operating,https://sid07designs.com/
+thequirkynaari,TheQuirkyNaari,Pitch #68,Fashion & Beauty,1,21,Customised Apparels,35.0,5.0,700.0,35.0,24.0,146.0,,deal,operating,https://thequirkynaari.com/
+hairoriginals,HairOriginals,Pitch #69,Fashion & Beauty,1,22,Natural Hair Extensions,60.0,2.0,3000.0,60.0,4.0,1500.0,,deal,operating,https://www.hairoriginals.in/
+poo-de-cologne,Poo-de-Cologne,Pitch #70,Fashion & Beauty,1,22,Toilet Spray with Essential Oils,75.0,5.0,1500.0,,,,,no_deal,operating,https://www.poodecologne.com/
+moonshine,Moonshine,Pitch #71,Food,1,22,Meads,80.0,0.5,16000.0,,,,,counter,operating,https://www.moonshinemeadery.com/
+falhari,Falhari,Pitch #72,Food,1,22,Fresh Fruits salads,50.0,2.0,2500.0,,,,,counter,operating,https://falhari.com/
+namhyafoods,NamhyaFoods,Pitch #73,Food,1,23,Ayurvedic Enriched Food,100.0,5.0,2000.0,50.0,10.0,500.0,50.0,deal,operating,https://namhyafoods.com/
+urbanmonkey,UrbanMonkey,Pitch #74,Fashion & Beauty,1,23,Streetwear,100.0,1.0,10000.0,,,,,counter,operating,https://www.urbanmonkey.com/
+guardiangears,GuardianGears,Pitch #75,Manufacturing,1,23,Motorcycle Luggage bags,30.0,5.0,600.0,,,,,counter,operating,https://guardiangears.in/
+modernmyth,ModernMyth,Pitch #76,Fashion & Beauty,1,23,Bags Slings Clutches Handbags Totes Laptop Bags Travel Essentials Pouches Trunks & Gifting,75.0,5.0,1500.0,,,,,no_deal,operating,https://www.modernmyth.in/
+thesassbar,TheSassBar,Pitch #77,Fashion & Beauty,1,24,Gifts Soaps,40.0,8.0,500.0,50.0,35.0,143.0,,deal,operating,https://www.thesassbar.com/
+kgagrotech,KGAgrotech,Pitch #78,Agriculture,1,24,Agricultural Innovations,30.0,10.0,300.0,10.0,40.0,25.0,20.0,deal,operating,https://www.instagram.com/jugaadu_kamlesh/
+nuskhakitchen,NuskhaKitchen,Pitch #79,Food,1,24,Homemade after delivery Foods,20.0,10.0,200.0,,,,,no_deal,operating,https://nuskhakitchen.com/
+pawsindia,PawsIndia,Pitch #80,Pets,1,25,Dog Products,50.0,4.0,1250.0,50.0,15.0,333.0,,deal,operating,https://pawsindia.com/
+sunfoxtechnologies,SunfoxTechnologies,Pitch #81,Health & Wellness,1,25,Portable ECG Device,100.0,2.0,5000.0,100.0,6.0,1667.0,,deal,operating,https://www.sunfox.in/
+alpino,Alpino,Pitch #82,Food,1,25,Roasted Peanut butter Products,150.0,2.0,7500.0,,,,,counter,operating,https://alpino.store/
+isakfragrances,IsakFragrances,Pitch #83,Fashion & Beauty,1,26,Perfumes Fragrances,50.0,8.0,625.0,50.0,50.0,100.0,,deal,operating,https://isakfragrances.com/
+julaaautomation,JulaaAutomation,Pitch #84,Manufacturing,1,26,Automatic Cradle,50.0,10.0,500.0,,,,,no_deal,operating,https://www.automaticjulaa.com/
+rareplanet,RarePlanet,Pitch #85,Manufacturing,1,26,Handicrafts,65.0,1.0,6500.0,65.0,3.0,2167.0,,deal,operating,https://rareplanet.in/
+thekacoffee,ThekaCoffee,Pitch #86,Food,1,27,Coffee Products,50.0,10.0,500.0,,,,,no_deal,operating,https://thekacoffee.com/
+watttechnovations,WattTechnovations,Pitch #87,Health & Wellness,1,27,Ventilated PPE Kits,0.00101,2.0,0.0,0.00101,4.0,0.0,,deal,operating,https://www.watttechnovations.com/
+alistetechnologies,AlisteTechnologies,Pitch #88,Technology,1,27,Automation Solutions,60.0,5.0,1200.0,,,,,counter,operating,https://www.alistetechnologies.com/
+insurancesamadhan,InsuranceSamadhan,Pitch #89,Business Services,1,27,Insurance Solutions,100.0,1.0,10000.0,100.0,4.0,2500.0,,deal,operating,https://www.insurancesamadhan.com/
+humpya2,HumpyA2,Pitch #90,Food,1,28,Organic Milk A2 Products,75.0,4.0,1875.0,100.0,15.0,667.0,,deal,operating,https://humpyfarms.com/
+kunafaworld,KunafaWorld,Pitch #91,Food,1,28,Kunafa food products,90.0,5.0,1800.0,,,,,no_deal,operating,https://www.kunafaworld.com/
+goldsafesolutions,GoldSafeSolutions,Pitch #92,Manufacturing,1,28,Anti-Suicidal Fan Rod,50.0,5.0,1000.0,50.0,30.0,167.0,,deal,operating,https://www.goldlife.co.in/
+wakaofoods,WakaoFoods,Pitch #93,Food,1,29,Jackfruit Products,75.0,5.0,1500.0,75.0,21.0,357.0,,deal,operating,https://wakaofoods.com/
+pddfalcon,PDDFalcon,Pitch #94,Manufacturing,1,29,Stainless Steel Items,75.0,3.0,2500.0,,,,,counter,operating,https://falconproducts.co.in/
+playboxtv,PlayBoxTV,Pitch #95,Business Services,1,29,Streaming Platform,100.0,3.5,2857.0,,,,,counter,operating,https://playboxtv.in/
+sippline,Sippline,Pitch #96,Manufacturing,1,30,Portable Glass Attachment Drinking Shields,75.0,15.0,500.0,,,,,no_deal,operating,https://www.sippline.com/
+kabaddiadda,KabaddiAdda,Pitch #97,Fitness & Sports,1,30,All-Kabaddi App,80.0,1.0,8000.0,80.0,6.0,1333.0,,deal,operating,https://www.kabaddiadda.com/
+shadesofspring,ShadesofSpring,Pitch #98,Business Services,1,30,Flowers,300.0,1.0,30000.0,,,,,no_deal,operating,https://shadesofspring.in/
+scholify,Scholify,Pitch #99,Education,1,30,Scholarship Platform,50.0,7.5,667.0,,,,,no_deal,operating,https://scholifyme.com/
+scrapshala,Scrapshala,Pitch #100,Manufacturing,1,31,Handmade Reusable Scrap Materials,50.0,10.0,500.0,,,,,no_deal,operating,https://scrapshala.com/
+sabjikothi,Sabjikothi,Pitch #101,Manufacturing,1,31,Vegetables Storage SaptKrishi,60.0,2.5,2400.0,,,,,no_deal,operating,https://www.saptkrishi.com/
+ayurythm,AyuRythm,Pitch #102,Health & Wellness,1,31,Ayurvedic Wellness App,75.0,2.0,3750.0,75.0,2.68,2799.0,,deal,operating,https://www.ayurythm.com/home/
+astrix,Astrix,Pitch #103,Manufacturing,1,31,Smart Locks Qtouch,75.0,3.0,2500.0,,,,,no_deal,operating,https://www.astrixengineering.com/
+theaandsid,TheaAndSid,Pitch #104,Business Services,1,32,Proposal Solutions,80.0,7.0,1143.0,,,,,no_deal,operating,https://theaandsid.com/
+experentialetc,ExperentialEtc,Pitch #105,Technology,1,32,Technology layered advertisement services,200.0,4.0,5000.0,,,,,counter,operating,https://www.experientialetc.com/
+growfitter,GrowFitter,Pitch #106,Technology,1,32,Rewards App,50.0,1.0,5000.0,50.0,2.0,2500.0,,deal,operating,https://www.growfitter.com/
+c3med-tech,C3Med-Tech,Pitch #107,Health & Wellness,1,32,Portable ophthalmic vision devices,35.0,6.0,583.0,,,,,counter,operating,https://c3prototypes.com/
+colourmemad-cmm,ColourMeMad-CMM,Pitch #108,Fashion & Beauty,1,33,Insoles,40.0,10.0,400.0,40.0,25.0,160.0,,deal,operating,https://yourfootdoctor.in/
+mavis,Mavi's,Pitch #109,Food,1,33,Vegan Fermented Food,40.0,5.0,800.0,,,,,no_deal,operating,https://mavispantry.com/
+tweeklabs,TweekLabs,Pitch #110,Fitness & Sports,1,33,Sportswear,40.0,2.0,2000.0,60.0,10.0,600.0,,deal,operating,https://www.tweek-labs.com/
+proxgy,Proxgy,Pitch #111,Technology,1,33,Virtual Reality,35.0,1.0,3500.0,100.0,10.0,1000.0,,deal,operating,https://www.proxgy.com/
+nomadfoodproject,NomadFoodProject,Pitch #112,Food,1,34,Bacon Jams Relishes,40.0,10.0,400.0,40.0,20.0,200.0,,deal,operating,https://nomadfoodproject.com/
+tweeinone,TweeInOne,Pitch #113,Fashion & Beauty,1,34,Reversible and convertible clothing,30.0,7.5,400.0,,,,,no_deal,operating,https://tweeinone.com/
+greenprotein,GreenProtein,Pitch #114,Food,1,34,Plant-Based Protein,60.0,2.0,3000.0,,,,,counter,operating,https://greenprotein.co.in/
+on2cook,On2Cook,Pitch #115,Food,1,34,Fastest Cooking Device,100.0,1.0,10000.0,,,,,no_deal,operating,https://on2cook.com/
+jainshikanji,JainShikanji,Pitch #116,Food,1,35,Lemonade,40.0,8.0,500.0,40.0,30.0,133.0,,deal,operating,https://jainshikanjimasala.com/
+woloo,Woloo,Pitch #117,Technology,1,35,Washroom Finder,50.0,4.0,1250.0,,,,,counter,operating,https://woloo.in/
+elcareindia,ElcareIndia,Pitch #118,Health & Wellness,1,35,Carenting for Elders,100.0,2.5,4000.0,,,,,no_deal,operating,https://elcare.co/
+sneakare,SneaKare,Pitch #119,Fashion & Beauty,1,36,Shoe Sneaker kits storage crates,20.0,5.0,400.0,21.0,12.0,175.0,,deal,operating,https://sneakare.com/
+frenchcrown,FrenchCrown,Pitch #120,Fashion & Beauty,1,36,Clothes,150.0,0.33,45455.0,,,,,counter,operating,https://frenchcrown.in/
+storemygoods,StoreMyGoods,Pitch #121,Business Services,1,36,Storage solutions,100.0,1.75,5714.0,50.0,4.0,1250.0,50.0,deal,operating,https://storemygoods.in/
+devnagri,Devnagri,Pitch #122,Technology,1,36,Translation of language content,100.0,1.0,10000.0,,,,,counter,operating,https://devnagri.com/
+witblox,WitBlox,Pitch #123,Manufacturing,1,0,Kids playing equipment,60.0,3.0,2000.0,60.0,10.0,600.0,,deal,operating,https://witblox.com/
+kineer,Kineer,Pitch #124,Food,1,0,Packaged drinking water,100.0,10.0,1000.0,,,,,no_deal,operating,https://www.kineerblessed.com/
+pichem,PiChem,Pitch #125,Manufacturing,1,0,Chemical products,40.0,5.0,800.0,,,,,no_deal,operating,http://www.pichem.in/
+clensta,Clensta,Pitch #126,Fashion & Beauty,1,0,Waterless bathing technology products,100.0,1.0,10000.0,,,,,no_deal,operating,https://clensta.com/
+infinitiinsects,InfinitiInsects,Pitch #127,Pets,1,0,Live insect feed for pets,25.0,10.0,250.0,,,,,no_deal,operating,https://infiniti-insects.business.site/
+ashwapro,AshwaPro,Pitch #128,Business Services,1,0,Outdoor cycling gym,50.0,10.0,500.0,,,,,no_deal,operating,https://ashwa.pro/
+mine4nine,Mine4Nine,Pitch #129,Fashion & Beauty,1,0,Trendy maternity dresses,75.0,4.0,1875.0,,,,,no_deal,operating,https://mine4nine.in/
+studiobeej,StudioBeej,Pitch #130,Fashion & Beauty,1,0,Sustainable leather accessories,75.0,7.5,1000.0,,,,,no_deal,operating,https://studiobeej.com/
+sattuz,Sattuz,Pitch #131,Food,1,0,Foods Beverages super food,25.0,5.0,500.0,,,,,no_deal,operating,https://sattuz.in/
+scintiglo,Scintiglo,Pitch #132,Health & Wellness,1,0,Diagnostic device for microalbuminuria estimation,75.0,1.0,7500.0,,,,,counter,operating,https://cemd.in/
+glii,Glii,Pitch #133,Business Services,1,0,Dating app for LGBTQ,40.0,4.0,1000.0,,,,,no_deal,operating,https://www.glii.in/
+stanleeindia,StanleeIndia,Pitch #134,Electronics,1,0,Televisions,60.0,3.0,2000.0,,,,,no_deal,operating,https://www.stanleeindia.com/
+spacekidzindia,SpaceKidzIndia,Pitch #135,Manufacturing,1,0,Small Satellites by kids,100.0,2.0,5000.0,,,,,no_deal,operating,https://www.spacekidzindia.in/
+urbannaps,UrbanNaps,Pitch #136,Business Services,1,0,Smart Napping Pod,50.0,4.0,1250.0,,,,,counter,operating,https://urbannaps.com/
+gizmoswala,Gizmoswala,Pitch #137,Entertainment,1,0,Sex toys and games,75.0,5.0,1500.0,,,,,no_deal,operating,https://www.gizmoswala.com/
+zyppelectric,ZyppElectric,Pitch #138,Automotive,1,0,Electrical Vehicles,220.0,1.0,22000.0,,,,,no_deal,operating,https://zypp.app/
+picsniff,Picsniff,Pitch #139,Technology,1,0,Face recognition based image sharing,55.0,1.0,5500.0,,,,,counter,operating,https://algomage.com/algoshare
+deciwood,Deciwood,Pitch #140,Electronics,1,0,Portable wooden Bluetooth speakers,50.0,3.5,1429.0,,,,,no_deal,operating,https://deciwood.com/
+happybar,HappyBar,Pitch #141,Food,1,0,FitSport delicious snacks,60.0,2.0,3000.0,,,,,no_deal,operating,https://www.fitsport.me/
+tathastulive,Tathastulive,Pitch #142,Business Services,1,0,"Offer Daan, Puja and Yajna",50.0,10.0,500.0,,,,,no_deal,operating,https://www.temple.biz/
+bandsandcups,BandsandCups,Pitch #143,Fashion & Beauty,1,0,Bra fitting service,40.0,10.0,400.0,,,,,no_deal,operating,https://www.bandsandcups.com/
+mywealthprotector,MyWealthProtector,Pitch #144,Business Services,1,0,Beyond Life Service,50.0,2.5,2000.0,,,,,no_deal,operating,https://mywealthprotector.com/
+theiris,TheIris,Pitch #145,Manufacturing,1,0,Pocket Microscopes,10.0,15.0,67.0,,,,,no_deal,operating,https://www.theiris.co.in/
+canebot,Canebot,Pitch #146,Food,1,0,Juice making machine,100.0,2.5,4000.0,,,,,no_deal,operating,https://www.canebot.com/
+oyedelhioye,OyeDelhiOye,Pitch #147,Food,1,0,Delhi Ke Chole Kulche,35.0,10.0,350.0,,,,,no_deal,operating,
+inaliassistivetech,InaliAssistiveTech,Pitch #148,Health & Wellness,1,0,Prosthetics,50.0,5.0,1000.0,,,,,no_deal,operating,https://inalifoundation.com/
+meerascelebrations,Meera'sCelebrations,Pitch #149,Business Services,1,0,Wedding ceremonial items,50.0,25.0,200.0,,,,,no_deal,operating,https://www.facebook.com/meeracelebrations/
+artment,Artment,Pitch #150,Lifestyle,1,0,Exquisite pieces of home decor,170.0,2.5,6800.0,,,,,counter,operating,https://theartment.com/
+powertree,Powertree,Pitch #151,Manufacturing,1,0,Beautiful efficient solar panels,150.0,2.5,6000.0,,,,,no_deal,operating,https://powertree.co.in/
+eume,Eume,Pitch #152,Fashion & Beauty,1,0,Massager Backpack,150.0,2.0,7500.0,,,,,counter,operating,https://eumeworld.com/
+hoovu,Hoovu,Pitch #153,Business Services,2,1,Fresh Pooja flowers,80.0,1.0,8000.0,100.0,2.0,5000.0,,deal,operating,https://hoovufresh.com/
+dorji,Dorji,Pitch #154,Food,2,1,Flavors of Tea,30.0,5.0,600.0,30.0,15.0,200.0,,deal,operating,https://dorjeteas.com/
+recode,Recode,Pitch #155,Fashion & Beauty,2,1,Beauty & cosmetics,100.0,1.0,10000.0,,,,,no_deal,operating,https://shop.recodestudios.com/
+verymuchindian,VeryMuchIndian,Pitch #156,Fashion & Beauty,2,2,Paithani Handloom Sarees,50.0,3.0,1667.0,50.0,10.0,500.0,,deal,operating,https://www.verymuchindian.com/
+watchoutwearables,WatchoutWearables,Pitch #157,Electronics,2,2,Smart watches,200.0,5.0,4000.0,100.0,10.0,1000.0,100.0,deal,operating,https://www.watchoutwearables.com/
+soupx,SoupX,Pitch #158,Food,2,2,Soup based meals,75.0,6.0,1250.0,50.0,18.0,277.7777778,25.0,deal,operating,https://www.soupx.in/
+atmosphere,ATMOSPHERE,Pitch #159,Food,2,3,Varieties of kombucha,75.0,3.0,2500.0,,,,,counter,operating,https://atmospherestudio.in/
+stage,Stage,Pitch #160,Entertainment,2,3,Web series and movies in Indian languages,300.0,1.0,30000.0,150.0,0.6,25000.0,150.0,deal,operating,https://www.stage.in/
+girgit,Girgit,Pitch #161,Fashion & Beauty,2,3,color-changing clothing products,20.0,10.0,200.0,20.0,20.0,100.0,,deal,operating,https://www.girgitstore.com/
+gearheadmotors,GearHeadMotors,Pitch #162,Automotive,2,4,Electric vehicles bikes,75.0,2.0,3750.0,100.0,6.67,1499.250375,,deal,operating,https://www.ghmev.com/
+patilkaki,PatilKaki,Pitch #163,Food,2,4,Homemade snacks,40.0,2.5,1600.0,40.0,4.0,1000.0,,deal,operating,https://patilkaki.com/
+brandsdaddy,Brandsdaddy,Pitch #164,Manufacturing,2,4,Auto Fire Extinguisher,70.0,5.0,1400.0,35.0,5.0,700.0,35.0,deal,operating,https://www.brandsdaddy.com/
+winston,Winston,Pitch #165,Fashion & Beauty,2,5,Techno beauty products at home,100.0,4.0,2500.0,100.0,10.0,1000.0,,deal,operating,https://winstonindia.com/
+flatheads,Flatheads,Pitch #166,Fashion & Beauty,2,5,Shoes Sneakers Loafers,75.0,3.0,2500.0,,,,,counter,operating,https://www.flatheads.in/
+organicsmokes,OrganicSmokes,Pitch #167,Fashion & Beauty,2,5,Organic Cigarettes Cigarillos Smokes,100.0,1.0,10000.0,,,,,no_deal,operating,https://www.meaame.com/
+teafit,TeaFit,Pitch #168,Food,2,6,Refreshing beverages,50.0,3.0,1666.666667,50.0,8.0,625.0,,deal,operating,http://tea.fit/
+haqdarshak,Haqdarshak,Pitch #169,Business Services,2,6,Platform to know about welfare schemes for MSMEs,100.0,0.5,20000.0,100.0,2.0,5000.0,,deal,operating,https://haqdarshak.com/
+bhaskarspuranpolighar,Bhaskar'sPuranpoliGhar,Pitch #170,Food,2,6,Varieties of Puranpoli snacks,75.0,1.0,7500.0,,,,,no_deal,operating,http://bhaskarspuranpolighar.in/
+gunjanappsstudios,GunjanAppsStudios,Pitch #171,Technology,2,7,CHILDREN'S PLAYFUL LEARNING PARTNER,250.0,1.0,25000.0,,,,,no_deal,operating,https://gunjanappstudios.com/
+thesimplysalad,TheSimplySalad,Pitch #172,Food,2,7,Freshly chopped salads,30.0,10.0,300.0,30.0,10.0,300.0,,deal,operating,https://simplysalad.com/
+ayusynk,AyuSynk,Pitch #173,Health & Wellness,2,7,Digital Stethoscopes,100.0,1.5,6666.666667,50.0,3.5,1428.571429,50.0,deal,operating,https://www.ayudevices.com/
+atypicaladvantage,AtypicalAdvantage,Pitch #174,Technology,2,8,Platform for persons with disabilities,30.0,1.0,3000.0,30.0,3.0,1000.0,,deal,operating,https://atypicaladvantage.in/
+houseofchikankari,HouseOfChikankari,Pitch #175,Fashion & Beauty,2,8,HANDMADE BY ARTISANS OF LUCKNOW,75.0,1.0,7500.0,75.0,3.75,2000.0,,deal,operating,https://www.houseofchikankari.in/
+magicofmemories,MagicOfMemories,Pitch #176,Fashion & Beauty,2,8,DNA Jewllery,25.0,5.0,500.0,,,,,no_deal,operating,https://www.themagicofmemories.com/
+paradyes,Paradyes,Pitch #177,Fashion & Beauty,2,9,Semi Permanent Hair Color,65.0,1.0,6500.0,65.0,2.0,3250.0,,deal,operating,https://www.birdsofparadyes.com/
+nestroots,Nestroots,Pitch #178,Lifestyle,2,9,"House of design, aesthetics and elegance",50.0,1.0,5000.0,50.0,2.0,2500.0,,deal,operating,https://www.nestroots.com/
+zillionaire,Zillionaire,Pitch #179,Fashion & Beauty,2,10,Unique styles of stones and jewels,50.0,3.3,1515.151515,100.0,10.0,1000.0,,deal,operating,https://zillionaireindia.com/
+credmate,Credmate,Pitch #180,Technology,2,10,Platform for credit score,50.0,5.0,1000.0,,,,,no_deal,operating,https://credmate.in/
+freebowler,Freebowler,Pitch #181,Fitness & Sports,2,10,Non-Electric & Portable Bowling Machines,75.0,7.5,1000.0,25.0,7.5,333.3333333,50.0,deal,operating,https://freebowler.com/
+abcsportsfitness,ABCSports&Fitness,Pitch #182,Fitness & Sports,2,11,Sports training institute,40.0,2.0,2000.0,40.0,10.0,400.0,,deal,operating,https://www.abcfitnessfirm.com/
+primebook,Primebook,Pitch #183,Technology,2,11,Android Apps on Windows laptops,75.0,1.5,5000.0,75.0,3.0,2500.0,,deal,operating,https://www.primebook.in/
+dailydump,DailyDump,Pitch #184,Manufacturing,2,11,Compost Bins,80.0,4.0,2000.0,30.0,4.0,750.0,50.0,deal,operating,https://www.dailydump.org/
+gharsoaps,GharSoaps,Pitch #185,Fashion & Beauty,2,12,Pure Organic Soaps,60.0,2.0,3000.0,60.0,4.0,1500.0,,deal,operating,https://www.gharsoaps.shop/
+janitri,Janitri,Pitch #186,Health & Wellness,2,12,Pregnancy Monitoring systems,100.0,2.5,4000.0,100.0,2.5,4000.0,,deal,operating,https://www.janitri.in/
+jaipurwatchcompany,JaipurWatchCompany,Pitch #187,Manufacturing,2,12,Made in India Imperial Automatic Watches,50.0,2.0,2500.0,,,,,no_deal,operating,https://jaipur.watch/
+insidefpv,InsideFPV,Pitch #188,Manufacturing,2,13,Plug and Fly Drones,75.0,4.0,1875.0,75.0,15.0,500.0,,deal,operating,https://www.insidefpv.com/
+angrakhaa,Angrakhaa,Pitch #189,Fashion & Beauty,2,13,Contemporary Indian clothing,40.0,5.0,800.0,40.0,20.0,200.0,,deal,operating,https://www.angrakhaa.com/
+diabexy,Diabexy,Pitch #190,Food,2,13,Diabetes Friendly Food Products,150.0,1.0,15000.0,,,,,counter,operating,https://diabexy.com/
+kyari,Kyari,Pitch #191,Manufacturing,2,14,Smart stick Guardian,51.0,1.0,5100.0,51.0,6.0,850.0,,deal,operating,https://kyari.in/
+moppfoods,MoppFoods,Pitch #192,Food,2,14,Mad over Parathas Pakodas,75.0,2.25,3333.333333,75.0,5.0,1500.0,,deal,operating,https://moppfoods.com/
+econiture,Econiture,Pitch #193,Clean Tech,2,14,Furniture from plastic waste,50.0,8.0,625.0,,,,,no_deal,operating,https://www.econiture.com/
+dobiee,Dobiee,Pitch #194,Food,2,15,CANDIES MUSKIEE TOYS,72.0,2.0,3600.0,72.0,6.5,1107.692308,,deal,operating,https://www.dobiee.com/
+fastbeetle,FastBeetle,Pitch #195,Business Services,2,15,Local courier and parcel service,90.0,3.0,3000.0,90.0,7.5,1200.0,,deal,operating,https://www.fastbeetle.com/
+pflow,Pflow,Pitch #196,Health & Wellness,2,15,Disposable uroflowmetry system,60.0,1.0,6000.0,60.0,6.0,1000.0,,deal,operating,https://tejnaksh.com/our-domains/healthcare-equipment/p-flow/
+vsmani,VSMani,Pitch #197,Food,2,16,Coffee and snacks,60.0,1.5,4000.0,19.0,1.0,1900.0,41.0,deal,operating,https://vsmani.com/
+sepal,Sepal,Pitch #198,Manufacturing,2,16,Bike Accessories,50.0,1.0,5000.0,50.0,2.0,2500.0,,deal,operating,https://sepal.in/
+solinas,Solinas,Pitch #199,Business Services,2,16,"Products organise the management of pipelines,manholes and septic tanks",90.0,2.0,4500.0,90.0,3.0,3000.0,,deal,operating,https://solinas.in/
+avimeeherbal,AvimeeHerbal,Pitch #200,Fashion & Beauty,2,17,Ayurveda hair skin products,280.0,0.5,56000.0,,,,,counter,operating,https://avimeeherbal.com/
+eyenic,eyenic,Pitch #201,Fashion & Beauty,2,17,Eyewear,75.0,6.0,1250.0,,,,,no_deal,operating,https://eyenic.in/
+ekatra,ekatra,Pitch #202,Lifestyle,2,17,Handmade paper goods,40.0,10.0,400.0,20.0,20.0,100.0,20.0,deal,operating,https://ekatrahandmade.com/
+raasa,Raasa,Pitch #203,Food,2,18,Food karts,50.0,5.0,1000.0,50.0,25.0,200.0,,deal,operating,https://raasakarts.com/
+neomotion,NeoMotion,Pitch #204,Manufacturing,2,18,Wheelchairs,100.0,1.0,10000.0,100.0,1.0,10000.0,,deal,operating,https://www.neomotion.in/
+licksters,licksters,Pitch #205,Food,2,18,Icecreams ice-pops,50.0,5.0,1000.0,25.0,5.0,500.0,25.0,deal,operating,https://www.licksters.com/
+sayonara,Sayonara,Pitch #206,Fashion & Beauty,2,18,Petticoat,100.0,1.0,10000.0,,,,,no_deal,operating,
+pmv,PMV,Pitch #207,Automotive,2,19,Personal Mobility Vehicle,100.0,1.0,10000.0,,,,,counter,operating,https://pmvelectric.com/
+spicestory,SpiceStory,Pitch #208,Food,2,19,Indian Sauces Chutneys,70.0,2.0,3500.0,70.0,5.0,1400.0,,deal,operating,https://spice-story.in/
+bullspree,Bullspree,Pitch #209,Technology,2,19,App to learn stock market basics,75.0,1.5,5000.0,75.0,2.86,2622.377622,,deal,operating,https://bullspree.com/
+snitch,Snitch,Pitch #210,Fashion & Beauty,2,20,Menswear,150.0,0.5,30000.0,150.0,1.5,10000.0,,deal,operating,https://www.snitch.co.in/
+portl,Portl,Pitch #211,Business Services,2,20,Portl studio gym,150.0,1.0,15000.0,150.0,2.5,6000.0,,deal,operating,https://portl.co/
+fattoslim,FatToSlim,Pitch #212,Fashion & Beauty,2,20,Diet Plan Weight Loss,20.0,1.0,2000.0,,,,,no_deal,operating,http://fattoslimbangalore.com/
+cheesecakeco,CheeseCake&Co.,Pitch #213,Food,2,21,Cakes Slices,100.0,2.0,5000.0,,,,,counter,operating,https://cheesecakeco.in/
+dabble,Dabble,Pitch #214,Manufacturing,2,21,Paints Crayons Brushes,50.0,10.0,500.0,15.0,10.0,150.0,35.0,deal,operating,https://dabbleplayart.com/
+cloudtailor,CloudTailor,Pitch #215,Business Services,2,21,Custom tailor online,100.0,1.4,7142.857143,,,,,no_deal,operating,https://www.cloudtailor.com/
+beunic,BeUnic,Pitch #216,Business Services,2,21,Platform for LGBTQ+ creators and entrepreneurs,100.0,10.0,1000.0,,,,,counter,operating,https://beunic.in/
+broomees,Broomees,Pitch #217,Business Services,2,22,Helpers homemakers for your home,80.0,2.0,4000.0,100.0,3.0,3333.333333,,deal,operating,https://broomees.com/
+ravel,Ravel,Pitch #218,Fashion & Beauty,2,22,Custom Hair Products,75.0,2.5,3000.0,75.0,10.0,750.0,,deal,operating,https://www.ravelcare.com/
+honeyveda,HoneyVeda,Pitch #219,Food,2,22,Honey in natural nutritious form,75.0,7.5,1000.0,50.0,20.0,250.0,25.0,deal,operating,https://www.honeyveda.in/
+padcare,PadCare,Pitch #220,Manufacturing,2,23,Menstrual hygiene disposal solution,50.0,2.0,2500.0,100.0,4.0,2500.0,,deal,operating,https://www.padcarelabs.com/
+swadeshiblessings,SwadeshiBlessings,Pitch #221,Lifestyle,2,23,Clay utensils and cookwares,50.0,5.0,1000.0,25.0,5.0,500.0,25.0,deal,operating,https://www.swadeshiblessings.in/
+oll,OLL,Pitch #222,Technology,2,23,Online Live Learning Skill development classes,30.0,2.0,1500.0,30.0,5.0,600.0,,deal,operating,https://www.oll.co/
+febris,Febris,Pitch #223,Health & Wellness,2,23,"Scrubs, Lab Coats & Medical Apparel",100.0,2.5,4000.0,,,,,no_deal,operating,https://www.febris.in/
+geeani,Geeani,Pitch #224,Automotive,2,24,Smallest EV tractor,75.0,7.5,1000.0,100.0,10.0,1000.0,,deal,operating,
+amore,Amore,Pitch #225,Food,2,24,Gelato Ice Cream Online,75.0,4.0,1875.0,75.0,7.5,1000.0,,deal,operating,https://www.amoregelato.com/
+leafyaffair,LeafyAffair,Pitch #226,Fashion & Beauty,2,24,Botanical Jewellery,50.0,2.5,2000.0,,,,,no_deal,operating,https://leafyaffair.com/
+scrapuncle,ScrapUncle,Pitch #227,Clean Tech,2,25,Sell scrap recyclables online,60.0,3.0,2000.0,60.0,5.0,1200.0,,deal,operating,https://scrapuncle.com/
+sharmajikiaata,SharmaJiKiAata,Pitch #228,Food,2,25,Freshly milled atta,40.0,10.0,400.0,40.0,20.0,200.0,,deal,operating,https://sharmajikaaata.com/
+manetain,Manetain,Pitch #229,Fashion & Beauty,2,25,Curly Hair Care Products,75.0,2.5,3000.0,75.0,10.0,750.0,,deal,operating,https://manetain.in/
+gavinparis,GavinParis,Pitch #230,Fashion & Beauty,2,26,Gender-Neutral Fashion,50.0,5.0,1000.0,,,,,counter,operating,https://www.gavinparis.com/
+unstop,UnStop,Pitch #231,Technology,2,26,Connecting talent colleges recruiters,100.0,1.0,10000.0,200.0,4.0,5000.0,,deal,operating,https://unstop.com/
+bluetea,BlueTea,Pitch #232,Food,2,26,Ayurvedic Herbal Tea,75.0,1.0,7500.0,50.0,3.0,1666.666667,25.0,deal,operating,https://bluetea.co.in/
+thegreensnack,TheGreenSnack,Pitch #233,Food,2,27,Healthy Snacks Online,100.0,2.0,5000.0,100.0,8.0,1250.0,,deal,operating,https://thegreensnackco.com/
+hobbyindia,HobbyIndia,Pitch #234,Lifestyle,2,27,Online Art & Craft Store,50.0,3.0,1666.666667,,,,,counter,operating,https://hobbyindia.store/
+flhexible,Flhexible,Pitch #235,Lifestyle,2,27,Composite paper honeycomb panels,50.0,7.5,666.6666667,,,,,no_deal,operating,https://www.flhexible.com/
+upthrust,UpThrust,Pitch #236,Fitness & Sports,2,27,ESPORTS AND GAMING ORGANISATION,75.0,3.0,2500.0,,,,,no_deal,operating,https://www.upthrustesports.com/
+zoff,Zoff,Pitch #237,Food,2,28,Cool Grind Technology Indian Spices,100.0,0.5,20000.0,100.0,1.25,8000.0,,deal,operating,https://zofffoods.com/
+desitoys,DesiToys,Pitch #238,Manufacturing,2,28,Indian Traditional Toys and Indoor Games,50.0,3.0,1666.666667,,,,,counter,operating,https://www.desitoys.in/
+cloudworx,CloudWorx,Pitch #239,Technology,2,28,NoCode Enterprise Metaverse App Builder,40.0,2.0,2000.0,40.0,3.2,1250.0,,deal,operating,http://www.cloudworx.ai/
+mahantam,Mahantam,Pitch #240,Manufacturing,2,29,Tea Glass Washing Machine,30.0,10.0,300.0,30.0,20.0,150.0,,deal,operating,https://mahantam.co.in/
+mindpeers,MindPeers,Pitch #241,Health & Wellness,2,29,For Mental Strength,53.0,1.0,5300.0,106.0,2.0,5300.0,,deal,operating,https://www.mindpeers.co/
+barosi,Barosi,Pitch #242,Food,2,29,Fresh & pure milk products,50.0,2.0,2500.0,,,,,no_deal,operating,https://www.barosi.in/
+daryaganj,Daryaganj,Pitch #243,Food,2,30,North Indian Cuisine restaurant,90.0,0.5,18000.0,90.0,1.0,9000.0,,deal,operating,https://daryaganj.com/
+dhruvvidyut,DhruvVidyut,Pitch #244,Automotive,2,30,Invention converts cycle into an electric cycle,0.0,0.5,0.0,0.0,0.5,0.0,,deal,operating,https://www.instagram.com/dhruvvidyutdv/?hl=en
+cellbell,CELLBELL,Pitch #245,Lifestyle,2,30,Gaming Office Chairs,90.0,1.5,6000.0,,,,,no_deal,operating,https://cellbell.in/
+tipayi,Tipayi,Pitch #246,Manufacturing,2,31,Balance Bike for Kids,50.0,10.0,500.0,,,,,counter,operating,https://www.vamshycle.com/
+digiqure,DigiQure,Pitch #247,Health & Wellness,2,31,Book Doctors Appointments Video Consultation,40.0,4.0,1000.0,40.0,10.0,400.0,,deal,operating,https://digiqure.com/
+nirmalaya,Nirmalaya,Pitch #248,Manufacturing,2,31,Incense products made from temple flowers,60.0,1.5,4000.0,,,,,no_deal,operating,https://nirmalaya.com/
+pabiben,Pabiben,Pitch #249,Fashion & Beauty,2,32,Handcrafted products sold directly by artisans,50.0,5.0,1000.0,10.0,5.0,200.0,40.0,deal,operating,https://www.pabiben.com/
+homestrap,Homestrap,Pitch #250,Lifestyle,2,32,Collection of organizer for home and travelling,70.0,1.0,7000.0,50.0,7.0,714.2857143,20.0,deal,operating,https://www.homestrap.com/
+ubreathe,uBreathe,Pitch #251,Manufacturing,2,32,Smart Natural Air Purifier,150.0,7.5,2000.0,50.0,5.0,1000.0,100.0,deal,operating,https://www.ubreathe.in/
+deyor,Deyor,Pitch #252,Technology,2,32,Chatbot integrated experiential travel website,100.0,1.0,10000.0,,,,,no_deal,operating,https://www.deyorcamps.com/
+imumz,iMumz,Pitch #253,Health & Wellness,2,33,Transforming pregnancy and parenting with app,70.0,1.0,7000.0,10.0,1.0,1000.0,60.0,deal,operating,https://www.imumz.com/
+thehealthybinge,TheHealthyBinge,Pitch #254,Food,2,33,Assorted Pack Baked Chips,50.0,5.0,1000.0,50.0,5.0,1000.0,,deal,operating,https://www.healthybinge.co.in/
+freakins,Freakins,Pitch #255,Fashion & Beauty,2,33,Fashionable Denim Apparel,70.0,1.0,7000.0,50.0,2.5,2000.0,20.0,deal,operating,https://freakins.com/
+perfora,Perfora,Pitch #256,Lifestyle,2,34,Toothpaste Electric Toothbrush,80.0,1.0,8000.0,80.0,2.5,3200.0,,deal,operating,https://perforacare.com/
+midnightangelsbypc,MidNightAngelsByPC,Pitch #257,Fashion & Beauty,2,34,Lounge & Travel wear,75.0,6.0,1250.0,,,,,counter,operating,https://midnightangelsbypc.com/
+curesee,CureSee,Pitch #258,Health & Wellness,2,34,Artificial Intelligence (AI) based vision therapy,40.0,5.0,800.0,50.0,10.0,500.0,,deal,operating,https://curesee.com/
+medulance,MeduLance,Pitch #259,Health & Wellness,2,35,One-stop solution for all healthcare needs,200.0,1.0,20000.0,200.0,2.0,10000.0,,deal,operating,https://medulance.com/
+cakelicious,Cakelicious,Pitch #260,Food,2,35,Cakes Online,25.0,5.0,500.0,25.0,20.0,125.0,,deal,operating,
+bowledio,Bowled.io,Pitch #261,Fitness & Sports,2,35,Play-to-Earn Social Gaming Platform,80.0,1.0,8000.0,,,,,no_deal,operating,https://www.bowled.io/
+toyshine,Toyshine,Pitch #262,Manufacturing,2,35,Collection of Toys,125.0,0.5,25000.0,,,,,no_deal,operating,https://toyshine.in/
+neuphony,neuphony,Pitch #263,Health & Wellness,2,36,Wearable EEG Headband,100.0,2.0,5000.0,100.0,5.4,1851.851852,,deal,operating,https://neuphony.com/
+amrutam,Amrutam,Pitch #264,Food,2,36,Ayurvedic Lifestyle products,50.0,2.0,2500.0,,,,,no_deal,operating,https://amrutam.co.in/
+holokitab,HoloKitab,Pitch #265,Technology,2,36,Augmented Reality content for books,45.0,10.0,450.0,45.0,25.0,180.0,,deal,operating,https://www.holokitab.in/
+zoe,Zoe,Pitch #266,Food,2,37,Nutrition For Life. Shop health & wellness products,75.0,5.0,1500.0,,,,,no_deal,operating,https://www.zoe.menu/
+hornback,Hornback,Pitch #267,Automotive,2,37,Diamond frame folding bicycles,50.0,1.0,5000.0,50.0,2.5,2000.0,,deal,operating,https://hornback.bike/
+malaki,Malaki,Pitch #268,Food,2,37,Non-Alcoholic Beverages,50.0,1.0,5000.0,50.0,3.0,1666.666667,,deal,operating,https://malaki.in/
+nanoclean,nanoclean,Pitch #269,Manufacturing,2,37,Contamination Control Solutions,80.0,2.0,4000.0,,,,,no_deal,operating,https://nanoclean.store/
+desmondji,DesmondJi,Pitch #270,Food,2,38,"Spirits, Liqueurs & Cocktail Blends",100.0,1.0,10000.0,,,,,no_deal,operating,http://www.desmondji.com
+cremeitalia,Cremeitalia,Pitch #271,Food,2,38,Fresh Italian Cheese Products,90.0,1.5,6000.0,,,,,no_deal,operating,https://cremeitalia.com/
+nawgati,nawgati,Pitch #272,Business Services,2,38,Congestion Management for Fuel Stations,67.0,2.0,3350.0,67.0,3.0,2233.333333,,deal,operating,https://www.nawgati.com/
+swytchd,Swytchd,Pitch #273,Automotive,2,38,All-inclusive Electric Vehicle Subscription,50.0,3.0,1666.666667,,,,,no_deal,operating,https://swytchd.com/
+gladful,GladFul,Pitch #274,Food,2,39,Natural High Protein Rich & Healthy Foods,50.0,2.0,2500.0,50.0,3.5,1428.571429,,deal,operating,https://gladful.in/
+pharmallama,Pharmallama,Pitch #275,Health & Wellness,2,39,Simplified pharmacy,100.0,1.5,6666.666667,200.0,5.0,4000.0,,deal,operating,https://pharmallama.com/
+craverajafoods,CraveRajaFoods,Pitch #276,Food,2,39,Cloud-kitchen service,65.0,3.0,2166.666667,,,,,no_deal,operating,https://craverajafoods.com/
+vaperfume,VAPerfume,Pitch #277,Lifestyle,2,39,"Devotional, meditational, and romantic incense",100.0,10.0,1000.0,,,,,no_deal,operating,http://www.vaperfume.com/
+hood,Hood,Pitch #278,Technology,2,40,Pseudonymous social network,120.0,0.2,60000.0,60.0,0.54,11111.11111,60.0,deal,operating,https://www.hood.live/
+twistingscoops,TwistingScoops,Pitch #279,Food,2,40,Authentic turkish ice cream,100.0,2.5,4000.0,,,,,counter,operating,https://twistingscoops.com/
+growit,GROWiT,Pitch #280,Agriculture,2,40,Protective farming products,100.0,1.0,10000.0,50.0,1.0,5000.0,50.0,deal,operating,https://thegrowit.com/
+makino,Makino,Pitch #281,Food,2,41,Nachos & Nuts,200.0,2.0,10000.0,,,,,no_deal,operating,https://makino-new.myshopify.com/
+trunome,Trunome,Pitch #282,Health & Wellness,2,41,Post Transplant Care,150.0,1.0,15000.0,150.0,2.0,7500.0,,deal,operating,https://acrannolife.com/
+wol3d,Wol3D,Pitch #283,Manufacturing,2,41,3D printing technology,150.0,1.0,15000.0,80.0,2.0,4000.0,70.0,deal,operating,https://worldoflilliputs.com/
+whatsupwellness,What'sUpWellness,Pitch #284,Food,2,41,Wellness in the form of quick bites,50.0,3.0,1666.666667,60.0,4.76,1260.504202,,deal,operating,https://whatsupwellness.in/
+proostbeer,ProostBeer,Pitch #285,Food,2,42,Freshly brewed beer,100.0,0.75,13333.33333,,,,,no_deal,operating,https://www.proost69.com/
+drcubes,DrCubes,Pitch #286,Food,2,42,Frozen Fresh cubes,80.0,15.0,533.3333333,,,,,no_deal,operating,https://drcubes.in/
+metroride,MetroRide,Pitch #287,Automotive,2,42,Metro Shuttle Service Access Transportation,75.0,1.0,7500.0,,,,,no_deal,operating,https://metroride.in/
+conker,Conker,Pitch #288,Technology,2,42,Skill Based Learning Online Courses,40.0,1.0,4000.0,,,,,no_deal,operating,https://learn.conkerworld.com/
+wtf,WTF,Pitch #289,Food,2,43,Where's The Food,75.0,5.0,1500.0,,,,,no_deal,operating,
+funngro,funngro,Pitch #290,Technology,2,43,Smart Teens work with Smart companies,50.0,1.25,4000.0,50.0,4.16,1201.923077,,deal,operating,https://www.funngro.com/
+aadvik,Aadvik,Pitch #291,Food,2,43,Buy Camel & Goat Milk,60.0,1.5,4000.0,15.0,1.5,1000.0,45.0,deal,operating,https://aadvikfoods.com/
+oyehappy,oyehappy,Pitch #292,Business Services,2,43,"Unique Gifts, Customized Gifts, Romantic Gifts, Thoughtful Gifts",50.0,1.0,5000.0,,,,,no_deal,operating,https://www.oyehappy.com/
+healthymaster,HealthyMaster,Pitch #293,Food,2,44,"Online Dry Fruits, Snacks, Berries, Chips",50.0,2.0,2500.0,50.0,6.5,769.2307692,,deal,operating,https://healthymaster.in/
+kitsons,Kitsons,Pitch #294,Lifestyle,2,44,"Stationery, Art & Craft, Books & Toy Retail Space",1000.0,10.0,10000.0,,,,,no_deal,operating,https://kitsons.in/
+londonbubble,LondonBubble,Pitch #295,Food,2,44,Waffle Chips Online,75.0,5.0,1500.0,75.0,15.0,500.0,,deal,operating,https://londonbubbleco.com/
+waggyzone,WaggyZone,Pitch #296,Pets,2,44,"Ice Cream Treat for Dogs, Puppies and Cats",50.0,5.0,1000.0,,,,,no_deal,operating,https://waggyzone.com/
+nutricook,NutriCook,Pitch #297,Food,2,45,"Smart Pots, Air Fryers, Air Fryer Oven",100.0,2.0,5000.0,50.0,10.0,500.0,50.0,deal,operating,https://www.nutricookindia.com/
+subhag,Subhag,Pitch #298,Health & Wellness,2,45,Health-tech IUI Treatment Procedure for Infertility,50.0,1.0,5000.0,20.0,1.0,2000.0,30.0,deal,operating,https://subhag.in/
+singhstyled,SinghStyled,Pitch #299,Fashion & Beauty,2,45,Sikh Gentleman to maintain their Guru-gifted identity,50.0,5.0,1000.0,50.0,10.0,500.0,,deal,operating,https://www.singhstyled.com/
+zsportstech,ZSportsTech,Pitch #300,Fitness & Sports,2,46,Cricket Sport Shop,60.0,2.0,3000.0,,,,,no_deal,operating,https://www.zsportstech.com/
+theplatedproject,ThePlatedProject,Pitch #301,Business Services,2,46,Decor Plates & Dinnerware,75.0,2.0,3750.0,75.0,3.75,2000.0,,deal,operating,https://www.theplatedproject.com/
+vsnapu,VsnapU,Pitch #302,Business Services,2,46,Professional Photography service,50.0,1.5,3333.333333,,,,,no_deal,operating,https://www.vsnapu.com/
+thehealthyfactory,TheHealthyFactory,Pitch #303,Food,2,46,Protein bread,75.0,2.1,3571.428571,,,,,no_deal,operating,https://www.thehealthfactory.in/
+brevistay,Brevistay,Pitch #304,Business Services,2,47,Booking hotels for hours,100.0,1.66,6024.096386,,,,,no_deal,operating,https://www.brevistay.com/
+soulup,SoulUp,Pitch #305,Business Services,2,47,Real Conversations Real People,50.0,3.0,1666.666667,50.0,5.0,1000.0,,deal,operating,https://www.soulup.in/
+thebigbookbox-chapteronebooks,TheBigBookBox ChapterOneBooks,Pitch #306,Lifestyle,2,47,New paperback and hardcover books,50.0,8.0,625.0,,,,,no_deal,operating,https://www.thebigbookbox.com/
+rubans,Rubans,Pitch #307,Fashion & Beauty,2,48,Artificial Jewellery Set Online,150.0,0.5,30000.0,100.0,1.0,10000.0,50.0,deal,operating,https://www.rubans.in/
+samenotification,SameNotification,Pitch #308,Technology,2,48,parental monitoring app,25.0,15.0,166.6666667,,,,,no_deal,operating,https://samenotification.com/
+bottomlinesprays,BottomLineSprays,Pitch #309,Lifestyle,2,48,portable jet spray,35.0,5.0,700.0,,,,,no_deal,operating,https://bottomlinesprays.com/
+lilgoodness,LilGoodness,Pitch #310,Food,2,48,Healthy Snacks,100.0,1.0,10000.0,50.0,1.0,5000.0,50.0,deal,operating,https://lilgoodness.com/
+forevermodest,ForeverModest,Pitch #311,Fashion & Beauty,2,49,premium Muslim women's clothing,20.0,10.0,200.0,20.0,20.0,100.0,,deal,operating,https://forevermodest.shop/
+sahayatha,Sahayatha,Pitch #312,Health & Wellness,2,49,smart wheelchair with an assistive cleansing device,100.0,10.0,1000.0,100.0,10.0,1000.0,,deal,operating,https://dhanvantribiomedical.com/
+wickedgud,WickedGud,Pitch #313,Food,2,49,High Protein & Fiber Gluten Free Vegan food,50.0,1.0,5000.0,,,,,no_deal,operating,https://wickedgud.com/
+maisha,maisha,Pitch #314,Fashion & Beauty,2,49,Handmade Cotton & Jacquard Bags,75.0,3.0,2500.0,10.0,1.0,1000.0,65.0,deal,operating,https://maishalifestyle.com/
+nishhair,NishHair,Pitch #315,Fashion & Beauty,2,50,100% Human Hair Extensions,100.0,2.0,5000.0,100.0,2.0,5000.0,,deal,operating,https://nishhair.com/
+mybyk,MYBYK,Pitch #316,Automotive,2,50,IoT-enabled bikes,200.0,1.0,20000.0,,,,,no_deal,operating,https://mybyk.in/
+godesi,GODESi,Pitch #317,Food,2,51,Handmade lollipops,90.0,0.5,18000.0,,,,,counter,operating,https://godesi.in/
+tac,TAC,Pitch #318,Fashion & Beauty,2,51,"ayurveda co for glowing skin, makeup & open pores",150.0,0.5,30000.0,81.0,1.0,8100.0,69.0,deal,operating,https://theayurvedaco.com/
+naara-aaba,Naara-Aaba,Pitch #319,Food,2,51,pears and plum wine,75.0,2.5,3000.0,50.0,5.0,1000.0,25.0,deal,operating,https://www.naaraaaba.com/
+stylobug,StyloBug,Pitch #320,Fashion & Beauty,2,51,Girls Dresses Online,80.0,2.0,4000.0,80.0,10.0,800.0,,deal,operating,https://stylobug.com/
+zenonco,ZenOnco,Pitch #321,Health & Wellness,2,0,saving lives from cancer,100.0,1.0,10000.0,,,,,counter,operating,https://zenonco.io/
+honesthome,HonestHome,Pitch #322,Clean Tech,3,1,Eco friendly products,100.0,2.0,5000.0,100.0,3.0,3333.333333,,deal,operating,https://honesthome.in/
+adilqadri,AdilQadri,Pitch #323,Fashion & Beauty,3,1,Perfumes and Attar,100.0,0.5,20000.0,100.0,1.0,10000.0,,deal,operating,https://www.adilqadri.com/
+consciouschemist,ConsciousChemist,Pitch #324,Fashion & Beauty,3,1,Skincare Products,60.0,2.0,3000.0,,,,,no_deal,operating,https://consciouschemist.com/
+thecinnamonkitchen,TheCinnamonKitchen,Pitch #325,Food,3,2,Plant-based healthy snacks,60.0,2.0,3000.0,60.0,5.0,1200.0,,deal,operating,https://cinnamon.kitchen/
+wtfgyms,WtfGyms,Pitch #326,Business Services,3,2,Gyms service,100.0,2.0,5000.0,,,,,no_deal,operating,https://wtfup.me/
+intervue,Intervue,Pitch #327,Technology,3,2,Conducts technical interviews online,150.0,1.0,15000.0,150.0,2.0,7500.0,,deal,operating,https://www.intervue.io/
+rodbez,RodBez,Pitch #328,Automotive,3,3,Taxi-service for Bihar,50.0,5.0,1000.0,20.0,5.0,400.0,30.0,deal,operating,https://rodbez.in/
+blix,Blix,Pitch #329,Technology,3,3,Robotics toys,80.0,2.0,4000.0,80.0,4.0,2000.0,,deal,operating,https://blix.in/
+homversity,Homversity,Pitch #330,Technology,3,3,Digital student housing app,65.0,2.0,3250.0,,,,,no_deal,operating,https://www.homversity.com/
+turms,TURMS,Pitch #331,Fashion & Beauty,3,4,Intelligent Clothing,120.0,2.0,6000.0,120.0,4.0,3000.0,,deal,operating,https://urturms.com/
+mintree,mintree,Pitch #332,Fashion & Beauty,3,4,Skincare products,90.0,1.0,9000.0,90.0,1.5,6000.0,,deal,operating,https://mintree.us/
+80wash,80Wash,Pitch #333,Manufacturing,3,4,Waterless washing machine,100.0,2.5,4000.0,,,,,no_deal,operating,https://80wash.com/
+dilfoods,DilFoods,Pitch #334,Food,3,5,Virtual restaurant service,50.0,0.5,10000.0,200.0,2.67,7490.636704,,deal,operating,https://dilfoods.in/
+aikavachpanoplia,AIKavach/Panoplia,Pitch #335,Technology,3,5,Online security app,50.0,1.25,4000.0,100.0,2.5,4000.0,,deal,operating,https://kavach.co.in/
+bartisans,Bartisans,Pitch #336,Food,3,5,Cocktail Mocktail mixers,100.0,2.5,4000.0,,,,,counter,operating,https://www.bartisans.in/
+aretto,Aretto,Pitch #337,Manufacturing,3,6,Expandable Shoes For Kids,80.0,1.0,8000.0,,,,,no_deal,operating,https://wearetto.com/
+kalakaram,Kalakaram,Pitch #338,Manufacturing,3,6,"Unique, creative and exciting DIY kits for all ages",50.0,2.5,2000.0,60.0,6.0,,,deal,operating,https://kalakaram.com/
+nabhisutra,NabhiSutra,Pitch #339,Fashion & Beauty,3,6,Navel Ayurvedic Oils Online,60.0,3.0,2000.0,,,,,no_deal,operating,https://nabhisutra.com/
+zorko,Zorko,Pitch #340,Food,3,7,Quick service restaurant,150.0,1.0,15000.0,,,,,counter,operating,https://zorko.in/
+tramboo,Tramboo,Pitch #341,Fitness & Sports,3,7,Kashmir willow bats,30.0,3.0,1000.0,30.0,4.0,750.0,,deal,operating,https://tramboosports.com/
+wehear,WeHear,Pitch #342,Health & Wellness,3,7,Hearing Solutions,250.0,1.0,25000.0,250.0,1.0,25000.0,,deal,operating,https://wehear.in/
+tiggle,Tiggle,Pitch #343,Food,3,8,Chocolate mixes,50.0,5.0,1000.0,50.0,20.0,250.0,,deal,operating,https://thetiggle.com/
+wyldcard,WYLDCard,Pitch #344,Technology,3,8,Customer as Infulencer,50.0,0.5,10000.0,75.0,1.5,5000.0,,deal,operating,https://www.getwyld.in/
+uplianceai,upliance.ai,Pitch #345,Lifestyle,3,8,Smart Cooker,100.0,1.0,10000.0,,,,,counter,operating,upliance.ai
+pizzagalleria,PizzaGalleria,Pitch #346,Food,3,9,100% Veg Pizza,100.0,2.0,5000.0,,,,,no_deal,operating,https://pizzagalleria.in/
+aicars,AiCars,Pitch #347,Automotive,3,9,Hydrogen powered AI Car,200.0,4.0,5000.0,,,,,no_deal,operating,https://aicars.in/
+rooftopapp,RooftopApp,Pitch #348,Technology,3,9,Art Learning platform,200.0,4.0,5000.0,,,,,no_deal,operating,https://rooftopapp.com/
+goenchifeni,GoenchiFeni,Pitch #349,Food,3,10,Alcohol brand,100.0,5.0,2000.0,200.0,15.0,1333.333333,,deal,operating,https://www.goenchi.com/homepage/
+arata,Arata,Pitch #350,Fashion & Beauty,3,10,Hair care,100.0,1.25,8000.0,100.0,1.33,7518.796992,,deal,operating,https://www.arata.in/
+vecros,Vecros,Pitch #351,Technology,3,10,Spatial AI drone,100.0,2.5,4000.0,20.0,1.0,2000.0,80.0,deal,operating,https://vecros.com/
+gudgum,GudGum,Pitch #352,Food,3,11,Healthy Chewing Gum brand,50.0,5.0,1000.0,80.0,10.0,800.0,,deal,operating,https://gudgum.in/
+evascalp,EvaScalp,Pitch #353,Health & Wellness,3,11,Post Chemo Scalp Cooling brand,30.0,1.2,2500.0,30.0,1.8,1666.666667,,deal,operating,https://evascalpcooling.co.in/
+elitty,Elitty,Pitch #354,Fashion & Beauty,3,11,Teenage Make-up,100.0,4.0,2500.0,,,,,counter,operating,https://elittybeauty.com/
+honeytwigs,HoneyTwigs,Pitch #355,Food,3,12,Honey products,75.0,3.0,2500.0,75.0,3.0,2500.0,,deal,operating,https://honeytwigs.co/
+koparo,Koparo,Pitch #356,Food,3,12,Coconut based Cleaning Products,70.0,1.0,7000.0,70.0,1.0,7000.0,,deal,operating,https://koparoclean.com/
+2ballz,2Ballz,Pitch #357,Fashion & Beauty,3,12,Mens Innerwear,30.0,5.0,600.0,,,,,no_deal,operating,https://2ballz.com/
+jewelbox,JewelBox,Pitch #358,Fashion & Beauty,3,13,Lab Grown Diamond Jewellery Brand,100.0,2.0,5000.0,200.0,6.0,3333.333333,,deal,operating,https://jewelbox.co.in/
+daakroom,DaakRoom,Pitch #359,Business Services,3,13,Letter Writing Services,36.0,4.0,900.0,36.0,6.0,600.0,,deal,operating,https://daakroom.com/
+nuvedo,Nuvedo,Pitch #360,Food,3,13,Mushroom Growing Service,50.0,3.0,1666.666667,,,,,no_deal,operating,https://nuvedo.com/
+walk,WALK,Pitch #361,Health & Wellness,3,14,Wearable Mobility Aid,50.0,1.5,3333.333333,50.0,2.3,2173.913043,,deal,operating,https://www.lifesparktech.com/
+rajaranicoaching,RajaRaniCoaching,Pitch #362,Fashion & Beauty,3,14,Clothes Tailoring Academy,130.0,5.0,2600.0,,,,,counter,operating,https://www.rajaranicoaching.com/
+decodeage,DecodeAge,Pitch #363,Health & Wellness,3,14,Age Longetivity Supplements,100.0,1.25,8000.0,100.0,2.25,4444.444444,,deal,operating,https://decodeage.com/
+alittleextra,ALittleExtra,Pitch #364,Fashion & Beauty,3,15,Hand Made Fabric Jewellery,48.0,6.0,800.0,60.0,7.5,800.0,,deal,operating,https://alittleextra.co.in
+assembly,Assembly,Pitch #365,Fashion & Beauty,3,15,Travel Bags,85.0,1.0,8500.0,,,,,counter,operating,https://assemblytravel.com/
+nashermiles,NasherMiles,Pitch #366,Fashion & Beauty,3,15,Travel Bags,300.0,0.75,40000.0,300.0,1.5,20000.0,,deal,operating,https://nashermiles.com/
+altco,AltCo,Pitch #367,Food,3,16,Plant based dairy products,150.0,2.0,7500.0,,,,,no_deal,operating,https://alt.company/
+without,Without,Pitch #368,Fashion & Beauty,3,16,Products made from Waste Plastic,75.0,1.0,7500.0,75.0,3.0,2500.0,,deal,operating,https://without.live
+kibo,Kibo,Pitch #369,Technology,3,16,TrestleLabs Optical Character Recognition,60.0,1.0,6000.0,60.0,6.0,1000.0,,deal,operating,https://www.trestlelabs.com/
+vold,VOLD,Pitch #370,Food,3,17,Energy Drink,50.0,2.0,2500.0,10.0,10.0,100.0,40.0,deal,operating,https://www.voldenergy.in/
+quirksmith,Quirksmith,Pitch #371,Fashion & Beauty,3,17,Jewellery,80.0,1.0,8000.0,,,,,counter,operating,https://quirksmith.com/
+urbanspace,UrbanSpace,Pitch #372,Lifestyle,3,17,Home Interiors,180.0,1.0,18000.0,,,,,counter,operating,https://www.urbanspacestore.in/
+hyperlab,HyperLab,Pitch #373,Fitness & Sports,3,18,"Sports analytics for agility, strength, reflexes, and stamina",10.0,1.0,1000.0,25.0,1.0,2500.0,,deal,operating,https://www.hyperlab.life/
+ecobiotraps,EcoBiotraps,Pitch #374,Clean Tech,3,18,Mosquito Breeding Prevention,50.0,2.0,2500.0,,,,,counter,operating,https://ecobiotraps.com/
+hoora,Hoora,Pitch #375,Technology,3,18,Auto Care App,80.0,2.0,4000.0,,,,,no_deal,operating,https://hoora.in/
+yesmadam,YesMadam,Pitch #376,Fashion & Beauty,3,19,Saloon service app,150.0,0.5,30000.0,150.0,2.0,7500.0,,deal,operating,https://www.yesmadam.com/
+zerodor,Zerodor,Pitch #377,Lifestyle,3,19,Waterless Urinal Technology,100.0,3.0,3333.333333,,,,,counter,operating,https://www.zerodor.in/
+toffeecoffeeroasters,ToffeeCoffeeRoasters,Pitch #378,Food,3,19,Coffee brand,60.0,2.0,3000.0,35.0,2.33,1502.145923,25.0,deal,operating,https://toffeecoffeeroasters.com/
+pushsports,PushSports,Pitch #379,Fitness & Sports,3,20,Kids & young adults for recreation & professional sport,80.0,1.0,8000.0,80.0,4.0,2000.0,,deal,operating,https://pushsports.in/
+orbo,ORBO,Pitch #380,Technology,3,20,AI-powered tools for beauty brands,100.0,0.75,13333.33333,100.0,1.0,10000.0,,deal,operating,https://www.orbo.ai/
+cannazoindia,CannazoIndia,Pitch #381,Fashion & Beauty,3,20,"Medical cannabis, alternative medications",150.0,5.0,3000.0,,,,,counter,operating,https://cannazoindia.com/
+chefling,Chefling,Pitch #382,Food,3,21,DIY Food Products,40.0,10.0,400.0,40.0,16.0,250.0,,deal,operating,https://chefling.in/
+intensefocus,IntenseFocus,Pitch #383,Fashion & Beauty,3,21,Designer Eye Wear,500.0,5.0,10000.0,,,,,no_deal,operating,https://intensefocus.com/
+milletamma,MilletAmma,Pitch #384,Food,3,21,Millet based Products,100.0,3.0,3333.333333,,,,,no_deal,operating,https://milletamma.com/
+dchica,D'chica,Pitch #385,Fashion & Beauty,3,22,Innerwears for Teenage Girls,80.0,1.0,8000.0,80.0,2.0,4000.0,,deal,operating,https://www.dchica.in/
+refit,Refit,Pitch #386,Electronics,3,22,Refurbished Phones,200.0,0.5,40000.0,200.0,1.0,20000.0,,deal,operating,https://refitglobal.com/
+houseofbeautyindia,HouseOfBeautyIndia,Pitch #387,Fashion & Beauty,3,22,Skin care Products,150.0,5.0,3000.0,,,,,no_deal,operating,https://houseofbeautyindia.com/
+artinci,Artinci,Pitch #388,Food,3,23,Zero Sugar Desserts,50.0,1.75,2857.142857,50.0,5.0,1000.0,,deal,operating,https://www.artinci.com/
+therageroom,TheRageRoom,Pitch #389,Business Services,3,23,Anger Management activities,20.0,30.0,66.66666667,,,,,no_deal,operating,https://rageroom.in/
+aastey,Aastey,Pitch #390,Fashion & Beauty,3,23,Athleisure Wear Company,80.0,2.0,4000.0,,,,,no_deal,operating,https://aastey.com/
+matri,Matri,Pitch #391,Health & Wellness,3,24,Period Pain Relieving Devices,60.0,4.0,1500.0,60.0,4.0,1500.0,,deal,operating,https://getmatri.com/
+rubbabu,Rubbabu,Pitch #392,Manufacturing,3,24,Rubber Foam Toys for kids,200.0,5.0,4000.0,,,,,no_deal,operating,https://rubbabu.com/
+gulabojaipur,GulaboJaipur,Pitch #393,Fashion & Beauty,3,24,Traditional Jaipur Clothing,90.0,1.0,9000.0,,,,,no_deal,operating,https://www.gulabojaipur.com/
+aristavault,AristaVault,Pitch #394,Manufacturing,3,25,Follow me suitcases,45.0,1.5,3000.0,20.0,1.0,2000.0,25.0,deal,operating,https://www.aristavault.com/
+tohands,ToHands,Pitch #395,Technology,3,25,App to sync transactions with calculator,55.0,1.0,5500.0,60.0,2.0,3000.0,,deal,operating,https://smart.tohands.in/
+plusgold,PlusGold,Pitch #396,Technology,3,25,Jewellery savings app that integrates digital gold investment,60.0,1.0,6000.0,60.0,1.5,4000.0,,deal,operating,https://plusgold.in/
+aroleap,Aroleap,Pitch #397,Health & Wellness,3,26,Smart Home Gym,100.0,2.5,4000.0,100.0,5.0,2000.0,,deal,operating,https://www.aroleap.com/
+cosmix,Cosmix,Pitch #398,Health & Wellness,3,26,Herbal Super Supplements,100.0,1.0,10000.0,100.0,1.0,10000.0,,deal,operating,https://cosmix.in/
+fabriclore,Fabriclore,Pitch #399,Fashion & Beauty,3,26,Custom Fabric Sourcing,68.7,1.0,6870.0,,,,,no_deal,operating,https://fabriclore.com/
+polishmepretty,PolishMePretty,Pitch #400,Fashion & Beauty,3,27,Nail Art Brand,25.0,25.0,100.0,25.0,25.0,100.0,,deal,operating,https://www.polishmepretty.in/
+gridmats,GridMats,Pitch #401,Manufacturing,3,27,PotHoleRaja Mats for Concrete Road making,500.0,2.0,25000.0,,,,,no_deal,operating,https://www.gridmats.com/
+unclepeterspancakes,UnclePetersPanCakes,Pitch #402,Food,3,27,Pancake focused QSR,60.0,2.0,3000.0,60.0,3.0,2000.0,,deal,operating,https://www.unclepeterspancakes.com/
+creativehatti,CreativeHatti,Pitch #403,Business Services,3,28,Graphic Sticker Designing Brand,60.0,2.0,3000.0,,,,,no_deal,operating,https://www.creativehatti.com/
+candidmen,CandidMen,Pitch #404,Fashion & Beauty,3,28,Fashion Rental Platform for Men,60.0,2.0,3000.0,60.0,5.0,1200.0,,deal,operating,https://candidmen.in/
+flyrobe,Flyrobe,Pitch #405,Fashion & Beauty,3,28,Fashion Rental Platform for Men and Women,50.0,1.0,5000.0,50.0,4.0,1250.0,,deal,operating,https://flyrobe.com/home/
+wiselife,WiseLife,Pitch #406,Health & Wellness,3,29,Yoga and wellness Accessories,60.0,2.0,3000.0,120.0,4.0,3000.0,,deal,operating,https://wiselife.in/
+cervicheck,Cervicheck,Pitch #407,Health & Wellness,3,29,Pragmatech Cervical Cancer Screening Test Kits,75.0,1.5,5000.0,75.0,5.0,1500.0,,deal,operating,https://pragmatech.co.in/cervicheck/
+eatverse,Eatverse,Pitch #408,Food,3,29,Multi brand Cloud Kitchen,100.0,1.0,10000.0,,,,,no_deal,operating,https://eatverse.in/
+avataarskincare,AvataarSkincare,Pitch #409,Fashion & Beauty,3,30,Skincare Services,70.0,1.0,7000.0,35.0,0.5,7000.0,35.0,deal,operating,https://avataarskin.com/
+chaltefirtemangalkaryalay,ChalteFirteMangalkaryalay,Pitch #410,Business Services,3,30,Portable Wedding Hall,200.0,10.0,2000.0,,,,,no_deal,operating,
+kryzenbiotech,KryzenBiotech,Pitch #411,Agriculture,3,30,Hydrophonic Farming,75.0,3.0,2500.0,75.0,15.0,500.0,,deal,operating,https://www.kryzen.com/
+fomo,FOMO,Pitch #412,Food,3,31,Brew Ice Tea,35.0,4.0,875.0,35.0,6.0,583.3333333,,deal,operating,https://fomobrews.com/
+modelverse,ModelVerse,Pitch #413,Technology,3,31,Advance AI based Image Model Wrapper,25.0,10.0,250.0,25.0,10.0,250.0,,deal,operating,https://www.modelverse.in/
+vikrantbikes,VikrantBikes,Pitch #414,Automotive,3,31,Hydrogen Ethanol fuel based bike,30.0,5.0,600.0,,,,,no_deal,operating,https://vikrantsubhashpawar.website3.me/
+theshellhair,TheShellHair,Pitch #415,Fashion & Beauty,3,32,Hair Extensions,30.0,3.0,1000.0,30.0,3.0,1000.0,,deal,operating,https://theshellhair.com/
+rize,Rize,Pitch #416,Food,3,32,Energy Bars,45.0,6.0,750.0,,,,,no_deal,operating,https://rizebar.in/
+mepack,MEPACK,Pitch #417,Business Services,3,32,Custom Gym Subscription,7.0,10.0,70.0,7.0,10.0,70.0,,deal,operating,https://www.mepackfitness.com/
+baccabucci,BaccaBucci,Pitch #418,Fashion & Beauty,3,33,Footwear,250.0,1.0,25000.0,,,,,no_deal,operating,https://baccabucci.com/
+vobble,Vobble,Pitch #419,Education,3,33,Kids Audio Platform,25.0,1.5,1666.666667,25.0,2.0,1250.0,,deal,operating,https://www.vobble.fun/
+beunatural,BeUNatural,Pitch #420,Fashion & Beauty,3,33,Unisex Salon,60.0,2.5,2400.0,,,,,no_deal,operating,https://beunatural.in/
+erotissch,Erotissch,Pitch #421,Fashion & Beauty,3,34,Lingerie and Swimwear,75.0,3.0,2500.0,,,,,no_deal,operating,https://erotissch.com/
+niblerzz,Niblerzz,Pitch #422,Food,3,34,Sugar Free Candy,50.0,3.0,1666.666667,10.0,5.0,200.0,40.0,deal,operating,https://niblerzz.com/
+sorich,Sorich,Pitch #423,Food,3,34,Guilt free Snacks,90.0,2.5,3600.0,,,,,no_deal,operating,https://sorichorganics.com/
+littlebox,LittleBox,Pitch #424,Fashion & Beauty,3,35,Fast fashion D2C,75.0,1.0,7500.0,75.0,2.5,3000.0,,deal,operating,https://littleboxindia.com/
+cremecastle,CremeCastle,Pitch #425,Food,3,35,Customised Cakes and bakery products,60.0,1.5,4000.0,60.0,2.5,2400.0,,deal,operating,https://cremecastle.in/
+namakwali,Namakwali,Pitch #426,Food,3,35,Organic Spices,50.0,5.0,1000.0,10.0,5.0,200.0,40.0,deal,operating,https://www.namakwali.com/
+karibocosmetics,KariboCosmetics,Pitch #427,Fashion & Beauty,3,36,Customised DIY Lipstick,80.0,5.0,1600.0,,,,,no_deal,operating,https://karibocosmetics.com/
+deeva,Deeva,Pitch #428,Fashion & Beauty,3,36,Online Saree Platform,200.0,4.0,5000.0,75.0,6.0,1250.0,125.0,deal,operating,https://thedeeva.com/
+designtemplate,DesignTemplate,Pitch #429,Technology,3,36,Online Design Marketplace,100.0,2.5,4000.0,100.0,10.0,1000.0,,deal,operating,https://designtemplate.io/
+sama,Sama,Pitch #430,Business Services,3,37,Online Despite Resolution,100.0,1.0,10000.0,100.0,1.5,6666.666667,,deal,operating,https://www.sama.live/
+goldenfeathers,GoldenFeathers,Pitch #431,Manufacturing,3,37,Fabrics made from Butchery Chicken Waste,500.0,5.0,10000.0,,,,,no_deal,operating,https://goldenfeather.co.in/
+myracleio,Myracle.io,Pitch #432,Technology,3,37,4D Edutainment,120.0,3.0,4000.0,,,,,no_deal,operating,https://www.myracle.io/
+cup-ji,Cup-ji,Pitch #433,Food,3,38,Flavoured Instant Tea in Cups,50.0,5.0,1000.0,,,,,no_deal,operating,https://cupji.com/
+atoddlerthing,AToddlerThing,Pitch #434,Fashion & Beauty,3,38,Baby Clothing and Essentials,80.0,2.0,4000.0,40.0,2.0,2000.0,40.0,deal,operating,https://www.atoddlerthing.com/
+flexifyme,FlexifyMe,Pitch #435,Health & Wellness,3,38,Body Pain Management Platform,100.0,2.0,5000.0,50.0,1.32,3787.878788,50.0,deal,operating,https://www.flexifyme.com/
+dharaksha,Dharaksha,Pitch #436,Clean Tech,3,39,Ecosolution Sustainable Material Science,0.0125,1.0,1.25,0.0125,1.0,1.25,,deal,operating,https://www.dharaksha.com/
+idreamcareer,iDreamCareer,Pitch #437,Technology,3,39,Career Counseling Platform,110.0,1.28,8593.75,60.0,1.0,6000.0,50.0,deal,operating,https://idreamcareer.com/
+rockpaperrum,RockPaperRum,Pitch #438,Food,3,39,Innovative Indian Rum,50.0,2.0,2500.0,20.0,1.0,2000.0,30.0,deal,operating,https://www.rockpaperrum.com/
+fitflex,Fit&Flex,Pitch #439,Food,3,40,"Variety of snacks, Muesli, Granola",100.0,3.0,3333.333333,,,,,counter,operating,https://fitandflex.in/
+sukham,Sukham,Pitch #440,Health & Wellness,3,40,Holistic sexual male wellness,100.0,3.33,3003.003003,,,,,no_deal,operating,https://www.sukham.life/
+smotect,Smotect,Pitch #441,Health & Wellness,3,40,Quit Smoking by tablets,100.0,1.0,10000.0,50.0,5.0,1000.0,50.0,deal,operating,https://www.smotect.com/
+katidhan,Katidhan,Pitch #442,Manufacturing,3,41,Autonomus Light Deterrence System,150.0,2.5,6000.0,75.0,5.0,1500.0,75.0,deal,operating,https://katidhan.com/
+nemaai,NEMAAI,Pitch #443,Technology,3,41,AI and Neuroscience based EdTech Platform,80.0,5.0,1600.0,40.0,8.0,500.0,40.0,deal,operating,https://nemaai.com/
+maplepods,MaplePods,Pitch #444,Business Services,3,41,Tech Hospitality and Entertainment Company,150.0,5.0,3000.0,,,,,no_deal,operating,https://www.maplepods.com/
+specops,SpecOps,Pitch #445,Others,3,42,Tactical clothing for Military,80.0,2.0,4000.0,40.0,2.0,2000.0,40.0,deal,operating,https://specops.in/
+kaabilkids,KaabilKids,Pitch #446,Technology,3,42,Online Chess Training Academy,70.0,2.0,3500.0,50.0,2.5,2000.0,20.0,deal,operating,https://kaabilkids.com/
+oddgiraffe,OddGiraffe,Pitch #447,Lifestyle,3,42,Journals and Planners for Mental Wellness,75.0,7.5,1000.0,,,,,no_deal,operating,https://www.oddgiraffe.com/
+nemocare,Nemocare,Pitch #448,Health & Wellness,3,43,NeoNatel Wearable Vital Monitor,100.0,2.5,4000.0,20.0,0.67,2985.074627,80.0,deal,operating,https://nemocare.in/
+whysoblue,WhySoBlue,Pitch #449,Fashion & Beauty,3,43,Clothing Brand,75.0,3.0,2500.0,40.0,3.0,1333.333333,35.0,deal,operating,https://whysobluelove.com/
+coratiatechnologies,CoratiaTechnologies,Pitch #450,Technology,3,43,Unmanned Underwater Robots,80.0,1.0,8000.0,80.0,1.0,8000.0,,deal,operating,https://coratia.com/
+coolant,Coolant,Pitch #451,Manufacturing,3,44,Nature-Based Cooling Technology,90.0,1.0,9000.0,,,,,no_deal,operating,https://www.coolant.co/
+xmachines,Xmachines,Pitch #452,Technology,3,44,Robotics and AI for Agriculture,72.0,4.0,1800.0,72.0,4.0,1800.0,,deal,operating,https://www.xmachines.ai/
+luvottica,Luvottica,Pitch #453,Lifestyle,3,44,Love-Making Yoga intimate Furniture,200.0,10.0,2000.0,,,,,no_deal,operating,https://www.luvottica.in/
+farmdidi,FarmDidi,Pitch #454,Food,3,45,Food Business training App,50.0,2.0,2500.0,100.0,10.0,1000.0,,deal,operating,https://www.farmdidi.com/
+popcorn,Popcorn,Pitch #455,Food,3,45,Ready to Eat Popcorn,75.0,7.5,1000.0,75.0,15.0,500.0,,deal,operating,https://pncpopcorn.com/
+prorata,Prorata,Pitch #456,Business Services,3,45,Fractional Car Ownership Platform,100.0,2.0,5000.0,50.0,10.0,500.0,50.0,deal,operating,https://www.proratacar.com/
+indigifts,Indigifts,Pitch #457,Business Services,3,46,Personal Festive Corporate Gifting,50.0,2.0,2500.0,50.0,4.0,1250.0,,deal,operating,https://indigifts.in/
+alienversions,AlienVersions,Pitch #458,Automotive,3,46,FuelV Smart Fuel Caps,50.0,5.0,1000.0,,,,,no_deal,operating,https://alienversions.com/
+rocca,Rocca,Pitch #459,Food,3,46,Premium Chocolates,60.0,4.0,1500.0,30.0,2.5,1200.0,30.0,deal,operating,https://myrocca.in/
+kikolive,KikoLive,Pitch #460,Technology,3,47,Listing and Creating Websites for Kirana Sellers,100.0,1.0,10000.0,,,,,no_deal,operating,https://kiko.live/
+melooha,Melooha,Pitch #461,Others,3,47,AI Powered Astrology Platform,80.0,2.0,4000.0,,,,,no_deal,operating,https://www.melooha.com/
+futrstudios,FUTRStudios,Pitch #462,Technology,3,47,Kyra Virtual Influencer for Businesses,100.0,2.5,4000.0,,,,,no_deal,operating,https://www.futrstudios.in/
+allter,Allter,Pitch #463,Lifestyle,3,48,Certified Organic Rash-Free Diapers,100.0,2.5,4000.0,100.0,4.0,2500.0,,deal,operating,https://letsallter.com/
+firstbudorganics,FirstBudOrganics,Pitch #464,Food,3,48,Organic Products,50.0,7.0,714.2857143,50.0,10.0,500.0,,deal,operating,https://firstbud.in/
+shararat,Shararat,Pitch #465,Lifestyle,3,48,Bedroom intimacy Fashion,60.0,7.0,857.1428571,,,,,no_deal,operating,https://shararat.in/
+competishun,Competishun,Pitch #466,Education,3,49,Coaching classes for IIT/JEE,200.0,1.0,20000.0,,,,,no_deal,operating,https://competishun.com/
+bombayclosetcleanse,BombayClosetCleanse,Pitch #467,Fashion & Beauty,3,49,Thrift shop resale Platform,100.0,2.5,4000.0,,,,,no_deal,operating,https://bombayclosetcleanse.in/
+kioskkaffee,KioskKaffee,Pitch #468,Food,3,49,Premium Coffee,90.0,3.0,3000.0,,,,,no_deal,operating,https://kiosk-kaffee.com/
+neonattack,NeonAttack,Pitch #469,Lifestyle,3,50,Premium Quality Neon Signs,75.0,3.0,2500.0,50.0,2.0,2500.0,25.0,deal,operating,https://www.neonattack.com/
+ptal,PTal,Pitch #470,Lifestyle,3,50,"Copper, Brass, and Bronze Kitchenware",50.0,1.0,5000.0,100.0,3.2,3125.0,,deal,operating,https://ptal.in/
+roadpilot,RoadPilot,Pitch #471,Technology,3,50,App for Truck Drivers and Fleet Owners,80.0,5.0,1600.0,,,,,no_deal,operating,https://roadpilot.co.in/
+smartmop,SmartMop,Pitch #472,Lifestyle,3,51,Caspian smart household cleaning device,15.0,1.0,1500.0,,,,,no_deal,operating,https://www.smartmop.in/
+lea,Lea,Pitch #473,Fashion & Beauty,3,51,"With real curves, to celebrate and accentuate the skin",100.0,2.0,5000.0,100.0,4.0,2500.0,,deal,operating,https://www.leaclothingco.com/
+krishnarama,$KrishnaRama,Pitch #474,Entertainment,3,51,Movie,200.0,30.0,666.6666667,,,,,no_deal,operating,
+rentit4me,Rentit4me,Pitch #475,Business Services,3,51,Marketplace where people can “Give on Rent” & “Take on Rent,150.0,5.0,3000.0,,,,,no_deal,operating,https://rentit4me.com/
+cooltheglobe,CoolTheGlobe,Pitch #476,Clean Tech,3,52,Movement to combat climate change,25.0,5.0,500.0,25.0,8.0,312.5,,deal,operating,https://www.cooltheglobe.org/
+canvaloop,Canvaloop,Pitch #477,Clean Tech,3,52,Sustainable fabrics manufacturer,100.0,1.33,7518.796992,200.0,4.0,5000.0,,deal,operating,http://www.canvaloop.com/
+digitalpaani,DigitalPaani,Pitch #478,Clean Tech,3,52,"Manage plants, deliver safe, compliant operations",70.0,1.0,7000.0,,,,,no_deal,operating,https://www.digitalpaani.com/
+faebeauty,FAEBeauty,Pitch #479,Fashion & Beauty,4,1,Innovative beauty products,100.0,1.0,10000.0,100.0,1.5,6666.666667,,deal,operating,https://www.faebeauty.in/
+confect,CONFECT,Pitch #480,Food,4,1,Delectable premium confectionery,100.0,1.0,10000.0,100.0,2.0,5000.0,,deal,operating,https://www.confect.in/
+indulge,Indulge,Pitch #481,Technology,4,1,Global luxury app,50.0,1.0,5000.0,,,,,no_deal,operating,https://indulge.global/
+blfabric,BLFabric,Pitch #482,Fashion & Beauty,4,2,Fabric retail offerings,100.0,2.0,5000.0,100.0,5.0,2000.0,,deal,operating,https://blfabric.com/
+culturecircle,CultureCircle,Pitch #483,Fashion & Beauty,4,2,Authentic and affordable sneaker collection,120.0,0.5,24000.0,300.0,3.0,10000.0,,deal,operating,https://www.culture-circle.com/
+nexerahealth,NexeraHealth,Pitch #484,Health & Wellness,4,2,Healthcare solution for employees,75.0,1.0,7500.0,,,,,no_deal,operating,https://nexera.health/
+nooe,NOOE,Pitch #485,Technology,4,3,Premium lifestyle accessories,50.0,1.0,5000.0,500.0,51.0,980.3921569,,deal,operating,https://nooe.co/
+gozero,GoZero,Pitch #486,Food,4,3,Indulgent guilt-free ice creams,100.0,1.0,10000.0,100.0,1.5,6666.666667,,deal,operating,https://letsgozero.in/
+curveelectric,CurveElectric,Pitch #487,Technology,4,3,e-bike sharing system,500.0,5.0,10000.0,,,,,no_deal,operating,https://www.curveelectric.com/
+gudworld,Gudworld,Pitch #488,Food,4,4,Organic jaggery delights,50.0,2.0,2500.0,50.0,5.0,1000.0,,deal,operating,https://gudworld.in/
+airth,airth,Pitch #489,Lifestyle,4,4,Innovative air purifiers for ACs,60.0,1.0,6000.0,100.0,3.7,2702.702703,,deal,operating,https://airth.in/
+onedios,OneDios,Pitch #490,Lifestyle,4,4,Convenient service request platform,75.0,1.5,5000.0,,,,,no_deal,operating,https://www.onedios.com/
+innergize,InnerGize,Pitch #491,Health & Wellness,4,5,Mental wellness wearables,54.0,1.5,3600.0,100.0,4.2,2380.952381,,deal,operating,https://getinnergize.com/
+personaltouchskincare,PersonalTouchSkincare,Pitch #492,Fashion & Beauty,4,5,Premium skin body home care,120.0,1.0,12000.0,,,,,no_deal,operating,https://www.skincarepersonaltouch.com/
+kiwikisanwindow,KIWIKisanWindow,Pitch #493,Lifestyle,4,5,Organic grocery solutions,50.0,1.0,5000.0,250.0,10.0,2500.0,,deal,operating,https://kiwikisanwindow.com/
+tripolegear,TripoleGear,Pitch #494,Fitness & Sports,4,6,Trekking gear essentials backpacks,100.0,1.0,10000.0,75.0,1.15,6521.73913,25.0,deal,operating,https://tripole.in/
+neosapien,Neosapien,Pitch #495,Technology,4,6,AI-powered superhuman personal assistant,80.0,2.5,3200.0,80.0,4.0,2000.0,,deal,operating,https://neosapien.xyz/
+misscheesecake,MissCheesecake,Pitch #496,Food,4,6,Delightful affordable cheesecakes,30.0,5.0,600.0,,,,,counter,operating,https://www.misscheesecake.store/
+speedkitchen,SpeedKitchen,Pitch #497,Food,4,7,Ready-to-move kitchens,200.0,3.0,6666.666667,200.0,6.0,3333.333333,,deal,operating,https://speedkitchen.in/
+mudgarclub,MudgarClub,Pitch #498,Fitness & Sports,4,7,Traditional fitness tools,50.0,10.0,500.0,50.0,12.5,400.0,,deal,operating,https://www.mudgarclub.com/
+imagimake,ImagiMake,Pitch #499,Education,4,7,Creative games and toys,150.0,0.5,30000.0,,,,,counter,operating,https://imagimake.com/
+beastlife,BeastLife,Pitch #500,Health & Wellness,4,8,Affordable protein supplements,100.0,1.0,10000.0,,,,,no_deal,operating,https://beastlife.in/
+godevil,GoDevil,Pitch #501,Fashion & Beauty,4,8,Trendy online fashion,80.0,2.0,4000.0,,,,,no_deal,operating,https://godevil.in/
+havintha,Havintha,Pitch #502,Fashion & Beauty,4,8,Premium hair care products,50.0,2.0,2500.0,,,,,counter,operating,https://havintha.in/
+nurturinggreen,NurturingGreen,Pitch #503,Lifestyle,4,9,Online plant nursery,100.0,1.0,10000.0,50.0,1.25,4000.0,50.0,deal,operating,https://nurturinggreen.in/
+kyari-2,kyari,Pitch #504,Lifestyle,4,9,Online plant nursery,80.0,0.8,10000.0,,,,,counter,operating,https://kyari.co/
+projectclay,ProjectClay,Pitch #505,Education,4,10,One-on-one college application mentorship,15.0,10.0,150.0,15.0,10.0,150.0,,deal,operating,https://www.projectclay.com/
+denibikes,DeniBikes,Pitch #506,Automotive,4,10,Affordable and eco-friendly electric motorcycles,30.0,10.0,300.0,,,,,no_deal,operating,
+prettylittleshop,PrettyLittleShop,Pitch #507,Lifestyle,4,10,Personalized gift solutions,30.0,10.0,300.0,,,,,no_deal,operating,https://prettylittleshopp.in/
+aquapeya,Aquapeya,Pitch #508,Lifestyle,4,11,Natural mineral water,70.0,2.0,3500.0,70.0,3.0,2333.333333,,deal,operating,https://www.aquapeya.com/
+jarsh,Jarsh,Pitch #509,Manufacturing,4,11,Innovative safety wearables,50.0,1.0,5000.0,50.0,1.5,3333.333333,,deal,operating,https://jarshsafety.com/
+dacby,DACBY,Pitch #510,Fashion & Beauty,4,11,Platform for pre-owned gaming consoles,75.0,2.2,3409.090909,,,,,no_deal,operating,https://dacby.com/
+shyle,Shyle,Pitch #511,Fashion & Beauty,4,12,Handcrafted jewellery silver,70.0,1.0,7000.0,70.0,1.5,4666.666667,,deal,operating,https://www.shyle.in/
+savaniheritage,SavaniHeritage,Pitch #512,Business Services,4,12,Innovative restoration techniques,300.0,1.0,30000.0,100.0,0.8,12500.0,200.0,deal,operating,https://www.savaniheritage.com/
+sneakinn,SNEAKINN,Pitch #513,Fashion & Beauty,4,12,Premium sneaker care solutions,90.0,3.0,3000.0,90.0,6.5,1384.615385,,deal,operating,https://sneakinn.in/
+fupro,fupro,Pitch #514,Health & Wellness,4,13,Affordable prosthetics Orthotics,60.0,1.0,6000.0,60.0,4.0,1500.0,,deal,operating,https://fupro.in/
+kanvas,Kanvas,Pitch #515,Fashion & Beauty,4,13,Heritage-inspired fashion footwear,60.0,6.0,1000.0,,,,,no_deal,operating,https://kanvas.world/
+ezo,ezo,Pitch #516,Manufacturing,4,13,Innovative billing machines,50.0,0.33,15151.51515,,,,,no_deal,operating,https://store.ezobooks.in/
+seven,Seven,Pitch #517,Technology,4,14,Innovative payment wearables developed,75.0,1.0,7500.0,75.0,1.5,5000.0,,deal,operating,https://seven.ooo/
+thefutureanimations,TheFutureAnimations,Pitch #518,Technology,4,14,Captivating two-dimensional animations,50.0,2.5,2000.0,50.0,10.0,500.0,,deal,operating,https://thefutureanimations.com/
+aignosis,Aignosis,Pitch #519,Technology,4,14,"Early screening, diagnosis, and detection of autism",50.0,4.0,1250.0,100.0,8.0,1250.0,,deal,operating,https://aignosis.in/
+rosha,Rosha,Pitch #520,Manufacturing,4,15,"Wireless, portable, and rechargeable lighting lamps",60.0,1.0,6000.0,60.0,4.0,1500.0,,deal,operating,https://roshaindia.com/
+makemypayment,MakeMyPayment,Pitch #521,Technology,4,15,Automated online fees payment reminder system,30.0,3.0,1000.0,,,,,no_deal,operating,https://www.makepayment.in/
+patchup,PatchUp,Pitch #522,Health & Wellness,4,15,Patches that provide vitamins through skin absorption,50.0,1.75,2857.142857,50.0,2.27,2202.643172,,deal,operating,https://patchuphealth.com/
+tikitoro,tikitoro,Pitch #523,Fashion & Beauty,4,16,Personal care products for kids and teens,25.0,0.5,5000.0,25.0,1.0,2500.0,,deal,operating,https://tikitoro.com/
+ashva,Ashva,Pitch #524,Health & Wellness,4,16,Musculoskeletal healthcare wearables,50.0,1.25,4000.0,50.0,4.0,1250.0,,deal,operating,https://ashvaweartech.com/
+aseemshakti,AseemShakti,Pitch #525,Fashion & Beauty,4,16,Ready-to-wear pocket saree,50.0,2.5,2000.0,50.0,10.0,500.0,,deal,operating,https://www.aseemshakti.com/
+rbdmachinetools,RBDMachineTools,Pitch #526,Agriculture,4,17,India's first power reaper with a seat,100.0,1.0,10000.0,50.0,1.0,5000.0,50.0,deal,operating,https://www.rbdmachine.com/
+midaspaint,MidasPaint,Pitch #527,Clean Tech,4,17,Eco-friendly paints,300.0,5.0,6000.0,,,,,no_deal,operating,https://www.midaspaint.com/
+goodlandpickleball,GoodlandPickleball,Pitch #528,Fitness & Sports,4,17,"Pickleball premium paddles, and courts",80.0,4.0,2000.0,80.0,6.0,1333.333333,,deal,operating,https://goodlandpickleball.com/
+thenaturikco,TheNaturikCo,Pitch #529,Food,4,18,High protein breakfast options,50.0,2.0,2500.0,400.0,22.22,1800.180018,,deal,operating,https://thenaturikco.com/
+metashot,Metashot,Pitch #530,Fitness & Sports,4,18,Console-like cricket game,80.0,1.5,5333.333333,160.0,5.0,3200.0,,deal,operating,https://metashot.in/
+gabrudichaap,GabruDiChaap,Pitch #531,Food,4,18,Flavourful soya chaap,70.0,1.0,7000.0,140.0,6.0,2333.333333,,deal,operating,https://gabrudichaap.com/
+yaanman,YaanMan,Pitch #532,Fashion & Beauty,4,19,Makeup for men,50.0,6.0,833.3333333,100.0,20.0,500.0,,deal,operating,https://www.yaanman.in/
+soniclamb,SonicLamb,Pitch #533,Lifestyle,4,19,Premium headphones,50.0,1.0,5000.0,50.0,1.0,5000.0,,deal,operating,https://in.soniclamb.com/
+woolah,Woolah,Pitch #534,Food,4,19,World’s first bagless tea dip,50.0,1.66,3012.048193,50.0,2.5,2000.0,,deal,operating,https://woolahtea.com/
+em5,EM5,Pitch #535,Fashion & Beauty,4,20,Pocket perfumes,70.0,2.0,3500.0,100.0,10.0,1000.0,,deal,operating,https://www.houseofem5.com/
+womanlikeu,WomanLikeU,Pitch #536,Fashion & Beauty,4,20,Body-type-specific womenswear,100.0,2.0,5000.0,100.0,3.0,3333.333333,,deal,operating,https://www.womanlikeu.com/
+bookleafpublishing,BookLeafPublishing,Pitch #537,Others,4,20,Self-publishing platform,90.0,5.0,1800.0,,,,,no_deal,operating,https://www.bookleafpub.com/
+str8bat,Str8bat,Pitch #538,Fitness & Sports,4,21,A batting sensor,150.0,1.0,15000.0,150.0,3.5,4285.714286,,deal,operating,https://www.str8bat.com/
+rubysorganics,Ruby'sOrganics,Pitch #539,Fashion & Beauty,4,21,"Natural and Vegan, Cruelty Free, Clean Cosmetics & Makeup Products",100.0,2.5,4000.0,100.0,8.0,1250.0,,deal,operating,https://rubysorganics.in/
+thegooddoll,TheGoodDoll,Pitch #540,Education,4,21,Sustainable fabric dolls,50.0,5.0,1000.0,,,,,no_deal,operating,https://thegooddoll.in/
+schickwheel,Schickwheel,Pitch #541,Manufacturing,4,22,Food trucks,70.0,1.0,7000.0,,,,,counter,operating,https://www.schickwheel.com/
+clapstoretoys,ClapStoreToys,Pitch #542,Education,4,22,kids' toys creativity and learning with Montessori Busy Boards,80.0,4.0,2000.0,100.0,10.0,1000.0,,deal,operating,https://clapstoretoys.com/
+rahejasolarfoodprocessing,RahejaSolarFoodProcessing,Pitch #543,Manufacturing,4,22,"High-quality, durable solar dryers",50.0,1.0,5000.0,175.0,4.38,3995.43379,,deal,operating,https://www.rsfp.in/
+wanderlooms,Wanderlooms,Pitch #544,Fitness & Sports,4,23,Adventure-inspired riding apparel,50.0,2.5,2000.0,50.0,4.0,1250.0,,deal,operating,https://www.wanderlooms.com/
+ugees,Ugees,Pitch #545,Lifestyle,4,23,India’s first undergarment wash,50.0,2.5,2000.0,50.0,4.0,1250.0,,deal,operating,https://www.ugees.in/
+altfcoworking,Alt.fCoworking,Pitch #546,Business Services,4,23,Innovative working spaces,100.0,0.75,13333.33333,,,,,counter,operating,https://www.altfcoworking.com/
+burgerbae,BurgerBae,Pitch #547,Fashion & Beauty,4,24,Sustainable streetwear clothing brand,100.0,2.5,4000.0,200.0,20.0,1000.0,,deal,operating,https://www.burgerbaeclothing.com/
+bobabhai,BobaBhai,Pitch #548,Food,4,24,Refreshing bubble teas,50.0,0.3,16666.66667,90.0,1.0,9000.0,,deal,operating,https://www.bobabhai.com/
+hexafun,Hexafun,Pitch #549,Fashion & Beauty,4,24,Quirky products with funky accessories,100.0,4.0,2500.0,,,,,no_deal,operating,https://hexafunstyles.com/
+repeatgud,RepeatGud,Pitch #550,Food,4,25,Chemical-free sauces,50.0,5.0,1000.0,50.0,10.0,500.0,,deal,operating,https://repeatgud.com/
+skatesupplyindia,SkateSupplyIndia,Pitch #551,Fitness & Sports,4,25,Skateboard distribution and retail,50.0,2.0,2500.0,,,,,counter,operating,https://www.skatesupplyindia.com/
+utopiandrinks,UtopianDrinks,Pitch #552,Food,4,25,Fresh fruit juices and smoothies,40.0,1.8,2222.222222,,,,,no_deal,operating,https://utopian.fit/
+gofig,GOFIG,Pitch #553,Clean Tech,4,26,Digital platform to minimize waste,50.0,2.0,2500.0,,,,,counter,operating,https://gofig.in/
+joyspoon,Joyspoon,Pitch #554,Food,4,26,Premium mukhwas and mouth fresheners,40.0,1.5,2666.666667,40.0,2.0,2000.0,,deal,operating,https://joyspoon.in/
+bambinos,bambinos,Pitch #555,Education,4,26,English communication school for kids,100.0,1.0,10000.0,100.0,1.5,6666.666667,,deal,operating,https://bambinos.live/
+fundoolabs,FundooLabs,Pitch #556,Education,4,27,DIY scientific and sensory toys,60.0,4.0,1500.0,66.0,7.0,942.8571429,,deal,operating,https://fundoolabs.com/
+gaon,Gaon,Pitch #557,Food,4,27,Authentic Indian desi food cuisine,80.0,4.0,2000.0,80.0,8.0,1000.0,,deal,operating,https://gaonrestaurant.com/
+eriweave,EriWeave,Pitch #558,Fashion & Beauty,4,27,Handwoven silk crafted by women,20.0,12.0,166.6666667,20.0,12.0,166.6666667,,deal,operating,https://eriweave.in/
+paleoobakes,PaleooBakes,Pitch #559,Food,4,28,Healthy sweets,100.0,6.5,1538.461538,100.0,9.0,1111.111111,,deal,operating,https://paleoobakes.com/
+neurasim,NeuraSim,Pitch #560,Health & Wellness,4,28,Innovative solutions for visual impairments,100.0,8.0,1250.0,,,,,no_deal,operating,https://neurasim.health/
+offmint,Offmint,Pitch #561,Fashion & Beauty,4,28,Luxury-ready fashion,0.0001,1.0,0.01,10.0,4.0,250.0,,deal,operating,https://offmint.com/
+chokhat,Chokhat,Pitch #562,Lifestyle,4,29,Affordable designer home decor,50.0,7.0,714.2857143,30.0,10.0,300.0,20.0,deal,operating,https://www.chokhat.in/
+zenmacoffee,ZenmaCoffee,Pitch #563,Food,4,29,Barista-level espresso at home,60.0,3.5,1714.285714,,,,,no_deal,operating,https://zenmacoffee.com/
+theelefant,TheEleFant,Pitch #564,Education,4,29,Toy subscription service,60.0,1.0,6000.0,,,,,no_deal,operating,https://www.theelefant.ai/
+betternutrition,BetterNutrition,Pitch #565,Food,4,30,Biofortified Nutrition Aata,60.0,1.0,6000.0,60.0,1.0,6000.0,,deal,operating,https://betternutritionforall.in/
+pinqpolka,PinqPolka,Pitch #566,Fashion & Beauty,4,30,Lifestyle products for women,100.0,2.5,4000.0,,,,,no_deal,operating,https://www.pinq.co/
+vibrasense,Vibrasense,Pitch #567,Health & Wellness,4,30,Life-saving innovations,100.0,2.0,5000.0,100.0,4.76,2100.840336,,deal,operating,https://www.vibrasense.in/
+nearbook,NearBook,Pitch #568,Education,4,31,A used books marketplace,40.0,20.0,200.0,40.0,20.0,200.0,,deal,operating,https://www.nearbook.app/
+memotag,Memotag,Pitch #569,Health & Wellness,4,31,IoT wearable for monitoring cognitive and physical health,50.0,5.0,1000.0,,,,,no_deal,operating,https://www.memotag.io/
+klimate,Klimate,Pitch #570,Fashion & Beauty,4,31,Climate impact solutions cooling vests,54.0,3.0,1800.0,,,,,no_deal,operating,https://think-lifestyle.com/
+healthfab,HealthFab,Pitch #571,Health & Wellness,4,32,Leakproof period panties,100.0,3.0,3333.333333,200.0,7.0,2857.142857,,deal,operating,https://www.healthfab.in/
+piematrix,PieMatrix,Pitch #572,Others,4,32,Premium telescopes and binoculars,100.0,3.0,3333.333333,,,,,counter,operating,https://thepiematrix.com/
+sudathi,Sudathi,Pitch #573,Fashion & Beauty,4,32,Elegant sarees kurtas,100.0,1.0,10000.0,100.0,4.0,2500.0,,deal,operating,https://sudathi.com/
+moderate,Moderate,Pitch #574,Health & Wellness,4,33,Calorie-burning tablets,50.0,1.25,4000.0,100.0,5.0,2000.0,,deal,operating,https://letsmoderate.com/
+hireforcare,HireForCare,Pitch #575,Health & Wellness,4,33,Digital nanny-hiring platform,36.0,3.0,1200.0,36.0,5.0,720.0,,deal,operating,https://hireforcare.com/
+dreamsmile,DreamSmile,Pitch #576,Health & Wellness,4,33,Advanced affordable dental solutions veneers,80.0,6.0,1333.333333,,,,,no_deal,operating,https://dreamsmileveneers.com/
+madmix,Madmix,Pitch #577,Food,4,34,Healthy snacks,50.0,1.0,5000.0,50.0,5.0,1000.0,,deal,operating,https://eatmadmix.com/
+palmonas,Palmonas,Pitch #578,Fashion & Beauty,4,34,Demi-fine jewellery,126.0,1.0,12600.0,126.0,1.0,12600.0,,deal,operating,https://www.palmonas.com/
+mkpowerandmobility,MKPowerAndMobility,Pitch #579,Automotive,4,34,e-mobility solutions Electric Vehicles for transport and passengers,350.0,5.0,7000.0,,,,,no_deal,operating,https://mkpowerandemobility.com/
+nidhisgrandmaasecret,Nidhi'sGrandmaaSecret,Pitch #580,Fashion & Beauty,4,35,Natural hair oil Ayurvedic,70.0,2.0,3500.0,70.0,5.0,1400.0,,deal,operating,https://grandmaasecret.com/
+solnce,Solnce,Pitch #581,Manufacturing,4,35,Solar equipment services,100.0,1.5,6666.666667,100.0,2.5,4000.0,,deal,operating,https://www.solnceenergy.com/
+borngood,BornGood,Pitch #582,Lifestyle,4,35,Plant-based home cleaners fabric Laundry Detergen,70.0,1.0,7000.0,,,,,no_deal,operating,https://www.borngood.in/
+dorabiandamili,DorabiAndAmili,Pitch #583,Fashion & Beauty,4,36,Online sustainable clothing brand,75.0,3.0,2500.0,100.0,4.0,2500.0,,deal,operating,https://shopdorabi.com/
+zebralearn,ZebraLearn,Pitch #584,Education,4,36,Modern book platform,100.0,0.8,12500.0,100.0,1.6,6250.0,,deal,operating,https://zebralearn.com/
+exclusivelane,ExclusiveLane,Pitch #585,Lifestyle,4,36,Unique hand-painted handloom products,50.0,1.0,5000.0,,,,,no_deal,operating,https://exclusivelane.com/
+medial,Medial,Pitch #586,Technology,4,37,Indian startup news and tech,50.0,1.0,5000.0,50.0,2.5,2000.0,,deal,operating,https://medial.app/
+panchaldairy,PanchalDairy,Pitch #587,Food,4,37,Artisanal and pastoral cheese,20.0,10.0,200.0,,,,,no_deal,operating,https://www.panchaldairy.com/
+musicpandit,MusicPandit,Pitch #588,Education,4,37,Music classes for kids,50.0,1.0,5000.0,,,,,no_deal,operating,https://www.musicpandit.com/
+cograd,Cograd,Pitch #589,Education,4,38,Innovative and affordable education teaching,100.0,2.0,5000.0,50.0,6.0,833.3333333,50.0,deal,operating,https://cograd.in/
+eatbetterco,EatBetterCo,Pitch #590,Food,4,38,Healthy delicious snacks,50.0,0.5,10000.0,50.0,0.5,10000.0,,deal,operating,https://eatbetterco.com/
+earthful,Earthful,Pitch #591,Health & Wellness,4,38,Health-boosting supplements,75.0,1.0,7500.0,75.0,2.5,3000.0,,deal,operating,https://earthful.me/
+trajectory,Trajectory,Pitch #592,Automotive,4,39,"Car seat pillows, backrests, and lumbar support",100.0,2.0,5000.0,50.0,3.0,1666.666667,50.0,deal,operating,https://www.trajectoryindia.com/
+kavithepoetry-artproject,KaviThePoetry-ArtProject,Pitch #593,Clean Tech,4,39,"Upcycled products eco-conscious glassware Raise, reuse, recycle with class Hand made",60.0,1.5,4000.0,,,,,no_deal,operating,https://kavipoetryart.in/
+f2df,F2DF,Pitch #594,Agriculture,4,39,e-commerce platform for farmers,50.0,1.0,5000.0,5.0,2.0,250.0,45.0,deal,operating,https://www.f2df.com/
+sugarstringsai,SugarStrings.ai,Pitch #595,Health & Wellness,4,40,Multiomic platform for managing chronic genetic DNA conditions,100.0,2.5,4000.0,,,,,no_deal,operating,https://sugarstrings.ai/
+momshome,MomsHome,Pitch #596,Education,4,40,Sustainable baby essentials,75.0,1.0,7500.0,75.0,2.0,3750.0,,deal,operating,https://www.momshome.in/
+catwalk,Catwalk,Pitch #597,Food,4,40,Non-alcoholic spirits,100.0,4.16,2403.846154,,,,,no_deal,operating,https://catwalkbotanics.com/
+beautywise,Beautywise,Pitch #598,Fashion & Beauty,4,41,Science-backed supplements for skin and hair,100.0,1.5,6666.666667,300.0,6.0,5000.0,,deal,operating,https://beautywise.in/
+ivory,Ivory,Pitch #599,Health & Wellness,4,41,Neuroscience-based gaming app,50.0,1.25,4000.0,50.0,5.0,1000.0,,deal,operating,https://www.liveivory.com/
+thehousepartybysavar,TheHousePartyBySavar,Pitch #600,Business Services,4,41,Luxury culinary catering service,100.0,5.0,2000.0,50.0,5.0,1000.0,50.0,deal,operating,https://thpbookings.com/
+glowglossary,GlowGlossary,Pitch #601,Food,4,42,Ceremonial-grade matcha Matcha Kit,60.0,4.0,1500.0,,,,,no_deal,operating,https://glowglossary.com/
+singhdentalcare,SinghDentalCare,Pitch #602,Health & Wellness,4,42,Comprehensive dental care by specialist,100.0,5.0,2000.0,,,,,no_deal,operating,https://singhdentalcare.in/
+tribalveda,TribalVeda,Pitch #603,Food,4,42,Premium jamun products superfoods made by tribal,50.0,2.0,2500.0,50.0,2.8,1785.714286,,deal,operating,https://tribalveda.in/
+anuvad,Anuvad,Pitch #604,Fashion & Beauty,4,43,E-textile fashion Humansing,50.0,5.0,1000.0,,,,,no_deal,operating,https://www.anuvad.co.in/
+fitelo,Fitelo,Pitch #605,Fitness & Sports,4,43,Holistic health and weight management,150.0,0.5,30000.0,150.0,1.0,15000.0,,deal,operating,https://fitelo.co/
+nanighar,Nanighar,Pitch #606,Food,4,43,Homemade delicacies Dishes,100.0,5.0,2000.0,,,,,no_deal,operating,https://nanighar.co.in/
+goodmonk,GoodMonk,Pitch #607,Fitness & Sports,4,44,"Multivitamins, probiotics, and fiber mix Lysine, Ashwagandha & Brahmi",100.0,1.67,5988.023952,50.0,1.0,5000.0,50.0,deal,operating,https://www.goodmonk.in/
+artbuzz,Artbuzz,Pitch #608,Business Services,4,44,Creative co-living and coworking spaces,100.0,3.0,3333.333333,,,,,no_deal,operating,https://www.artbuzz.in/
+tulua,Tulua,Pitch #609,Food,4,44,"Pure, unadulterated spices",50.0,2.0,2500.0,,,,,no_deal,operating,https://tulua.shop/
+taffykids,Taffykids,Pitch #610,Education,4,45,Playful kidswear for every occasion,75.0,1.0,7500.0,75.0,1.5,5000.0,,deal,operating,https://thetaffy.in/
+whalewearables,WhaleWearables,Pitch #611,Lifestyle,4,45,Groundbreaking women's safety wearable solutions,30.0,3.0,1000.0,30.0,3.0,1000.0,,deal,operating,https://whalewearables.com/
+zingavita,Zingavita,Pitch #612,Health & Wellness,4,45,High-quality modern Ayurvedic supplements shilajit,100.0,1.25,8000.0,,,,,no_deal,operating,https://www.zingavita.com/
+dhaagalife,DhaagaLife,Pitch #613,Fashion & Beauty,4,45,Accessories Handbags,75.0,5.0,1500.0,,,,,no_deal,operating,https://dhaagalife.com/
+tileskraft,Tileskraft,Pitch #614,Lifestyle,4,46,Wide range of tiles,60.0,12.0,500.0,,,,,no_deal,operating,https://tileskraft.com/
+krishnsakhi,Krishnsakhi,Pitch #615,Lifestyle,4,46,Handcrafted jewelry for Gods,37.5,2.5,1500.0,,,,,no_deal,operating,https://krishnsakhi.com/
+borecharger,BoreCharger,Pitch #616,Agriculture,4,46,Sustainable water bore solutions,75.0,1.5,5000.0,,,,,counter,operating,https://www.borecharger.com/
+superbolter,SuperBolter,Pitch #617,Lifestyle,4,47,Three-dimensional home designs,75.0,0.5,15000.0,,,,,no_deal,operating,https://www.superbolter.com/
+hiveschool,HiveSchool,Pitch #618,Education,4,47,Sales school college,60.0,5.0,1200.0,,,,,no_deal,operating,https://hiveschool.co/
+tintbox,Tintbox,Pitch #619,Lifestyle,4,47,Borosilicate glass bottles and lunch boxes,70.0,5.0,1400.0,,,,,no_deal,operating,https://tintbox.in/
+easyrugs,EasyRugs,Pitch #620,Lifestyle,4,48,"Sustainable, low-maintenance rugs",35.0,5.0,700.0,35.0,5.0,700.0,,deal,operating,https://easyrugs.in/
+stylestry,StylesTry,Pitch #621,Fashion & Beauty,4,48,Stylish women's footwear,50.0,1.0,5000.0,,,,,no_deal,operating,https://www.stylestry.com/
+quitci,Quitci,Pitch #622,Lifestyle,4,48,"Innovative anti-smoking device Smoke-Free, Nicotine-Free",50.0,2.0,2500.0,,,,,no_deal,operating,https://www.quitci.com/
+fitfeast,FitFeast,Pitch #623,Food,4,49,Protein-packed foods Protein Snacks,100.0,6.5,1538.461538,100.0,18.0,555.5555556,,deal,operating,https://fitfeast.in/
+thebearhouse,TheBearHouse,Pitch #624,Fashion & Beauty,4,49,Stylish and affordable menswear,300.0,1.0,30000.0,100.0,1.0,10000.0,200.0,deal,operating,https://thebearhouse.com/
+urbananimal,UrbanAnimal,Pitch #625,Pets,4,49,Dog DNA tests,45.0,5.0,900.0,,,,,no_deal,operating,https://urbananimal.co.in/
+nooky,Nooky,Pitch #626,Lifestyle,4,50,Aphrodisiac Mood Uplifting chocolates,60.0,1.0,6000.0,,,,,no_deal,operating,https://www.trynooky.in/
+subculture,Subculture,Pitch #627,Fashion & Beauty,4,50,Fetish leather Fashion,50.0,7.0,714.2857143,,,,,no_deal,operating,https://leathersubculture.com/
+woodsmen,Woodsmen,Pitch #628,Food,4,50,Himalayan whiskey,150.0,0.5,30000.0,,,,,no_deal,operating,https://woodsmenwhiskey.com/
+bhavisyaplast,BhavisyaPlast,Pitch #629,Clean Tech,4,51,Affordable RBG's bioplastics,50.0,1.5,3333.333333,200.0,10.0,2000.0,,deal,operating,
+ecoil,Ecoil,Pitch #630,Clean Tech,4,51,Food oil recycling,100.0,1.25,8000.0,50.0,1.0,5000.0,50.0,deal,operating,https://ecoil.in/
+rescript,Rescript,Pitch #631,Clean Tech,4,51,Sustainable stationery Recycled Paper Products,100.0,3.33,3003.003003,,,,,no_deal,operating,https://www.rescript.in/
+tickleyourart,TickleYourArt,Pitch #632,Others,4,52,Art by artists with Down syndrome,21.3,7.0,304.2857143,21.3,7.0,304.2857143,,deal,operating,https://tickleyourart.com/
+symbionic,Symbionic,Pitch #633,Health & Wellness,4,52,Advanced prosthetic arms easy-to-use prosthetics,80.0,2.0,4000.0,40.0,1.0,4000.0,40.0,deal,operating,https://www.symbionic.co/
+xlcinema,XLCinema,Pitch #634,Entertainment,4,52,Audio content platform for the visually impaired Automatic Content Augmentation Services,150.0,1.5,10000.0,,,,,no_deal,operating,https://www.xlcinema.in/
+thecroffleguys,TheCroffleGuys,Pitch #635,Food,5,1,Desserts and waffles,100.0,1.0,10000.0,250.0,5.0,5000.0,,deal,operating,
+lewisiawellness,LewisiaWellness,Pitch #636,Fashion & Beauty,5,1,natural skincare and haircare wellness,100.0,1.0,10000.0,,,,,no_deal,operating,https://lewisiawellness.com/
+guuglywuugly,GuuglyWuugly,Pitch #637,Education,5,1,kidswear clothing,50.0,5.0,1000.0,,,,,no_deal,operating,https://www.guuglywuugly.com/
+emomee,EMoMee,Pitch #638,Education,5,2,Educational and emotional toys,100.0,2.0,5000.0,200.0,4.0,5000.0,,deal,operating,https://emomee.com/
+captureatrip,CaptureATrip,Pitch #639,Entertainment,5,2,Community Travel company,75.0,1.5,5000.0,75.0,5.0,1500.0,,deal,operating,https://www.captureatrip.com/
+loopie,Loopie,Pitch #640,Education,5,2,Baby gear brand,75.0,1.0,7500.0,,,,,counter,operating,https://loopie.in/
+savesage,SaveSage,Pitch #641,Technology,5,3,Rewards Optimization,100.0,1.0,10000.0,400.0,9.0,4444.444444,,deal,operating,https://savesage.club/
+kalamlabs,KalamLabs,Pitch #642,Technology,5,3,Research Labs for aerial vechicles,200.0,0.67,29850.74627,200.0,1.25,16000.0,,deal,operating,https://www.kalamlabs.in/
+panteazy,Panteazy,Pitch #643,Fashion & Beauty,5,3,Intimate clothing brand for men,50.0,5.0,1000.0,,,,,no_deal,operating,https://www.panteazy.in/
+goatlife,GoatLife,Pitch #644,Food,5,4,Overnight Oats brand,36.0,1.0,3600.0,200.0,8.0,2500.0,,deal,operating,https://goatlife.co.in/
+planyt,Planyt,Pitch #645,Clean Tech,5,4,Smart plants,105.0,6.5,1615.384615,,,,,no_deal,operating,https://www.greenglobalaggrovation.com/
+avishkaar,Avishkaar,Pitch #646,Education,5,4,AI based toys for kids,80.0,1.0,8000.0,,,,,no_deal,operating,https://home.avishkaar.cc/
+emori,Emori,Pitch #647,Fashion & Beauty,5,5,Lab-grown diamond jewellery,75.0,1.0,7500.0,300.0,6.0,5000.0,,deal,operating,https://emori.in/
+truediamond,TrueDiamond,Pitch #648,Fashion & Beauty,5,5,Lab-grown diamond jewellery,108.0,1.0,10800.0,,,,,no_deal,operating,https://truediamond.in/
+smylo,Smylo,Pitch #649,Pets,5,6,Pet food brand,68.0,1.0,6800.0,75.0,1.0,7500.0,,deal,operating,https://getsmylo.com/
+nootie,Nootie,Pitch #650,Pets,5,6,Pet food brand,100.0,1.2,8333.333333,100.0,4.0,2500.0,,deal,operating,https://www.nootie.in/
+pistabarfi,Pistabarfi,Pitch #651,Food,5,7,Traditional sweets brand,30.0,5.0,600.0,,,,,no_deal,operating,https://pistabarfi.com/
+corellifecare,CorelLifecare,Pitch #652,Food,5,7,Nutrient food for fish farming,120.0,2.0,6000.0,120.0,8.0,1500.0,,deal,operating,https://corellifecare.com/
+vryse,vryse,Pitch #653,Technology,5,7,AI optimization platform,40.0,2.0,2000.0,40.0,10.0,400.0,,deal,operating,https://vryse.co/
+mypb,MyPB,Pitch #654,Food,5,8,Peanut butter brand,70.0,10.0,700.0,70.0,15.0,466.6666667,,deal,operating,https://mypb.co.in/
+xstep,xSTEP,Pitch #655,Health & Wellness,5,8,Non evasive device for spine injuries,100.0,1.0,10000.0,100.0,10.0,1000.0,,deal,operating,https://vivatronix.com/
+truthandhair,TruthAndHair,Pitch #656,Fashion & Beauty,5,8,Curly hair care brand,100.0,2.5,4000.0,250.0,25.0,1000.0,,deal,operating,https://truthandhair.com/
+metafashion,MetaFashion,Pitch #657,Technology,5,9,Digital products company for Roblox,100.0,10.0,1000.0,,,,,no_deal,operating,https://metafashion.in/
+japam,Japam,Pitch #658,Lifestyle,5,9,Spiritual wearables brand,150.0,1.0,15000.0,150.0,1.0,15000.0,,deal,operating,https://japam.in/
+zenbarefoot,ZenBarefoot,Pitch #659,Fashion & Beauty,5,9,Barefoot shoes brand,100.0,5.0,2000.0,,,,,no_deal,operating,https://www.zenbarefoot.com/
+ridev,RIDEV,Pitch #660,Automotive,5,10,E-scooter leasing renting company,600.0,3.0,20000.0,100.0,3.0,3333.333333,500.0,deal,operating,https://ridev.in/
+stroom,Stroom,Pitch #661,Food,5,10,Protein bar brand,100.0,2.0,5000.0,100.0,2.5,4000.0,,deal,operating,https://www.stroom.in/
+tbfo,TBFO,Pitch #662,Fashion & Beauty,5,10,Women clothing brand,100.0,5.0,2000.0,,,,,no_deal,operating,https://www.tbfo.in/
+neurapexai,Neurapexai,Pitch #663,Health & Wellness,5,11,AI assisted diagnostic platform,60.0,5.0,1200.0,60.0,5.0,1200.0,,deal,operating,https://www.neurapex.in/
+wrestlefanent,Wrestlefanent,Pitch #664,Fitness & Sports,5,11,Wrestling fan event platform,75.0,10.0,750.0,,,,,no_deal,operating,
+ayuvyaandimfresh,Ayuvyaandimfresh,Pitch #665,Health & Wellness,5,11,Ayurveda based supplements and beauty products,100.0,0.5,20000.0,,,,,no_deal,operating,https://ayuvya.com/
+everymorningcartel,EveryMorningCartel,Pitch #666,Food,5,12,Dining cafe brand,200.0,5.0,4000.0,200.0,12.0,1666.666667,,deal,operating,https://www.everymorningcartel.com/
+cinefaistudios,Cinefaistudios,Pitch #667,Technology,5,12,Gen-AI powered content studio,100.0,5.0,2000.0,50.0,5.0,1000.0,50.0,deal,operating,https://www.cinefai.com/
+sampark,Sampark,Pitch #668,Automotive,5,12,QR based vehicle tag,100.0,2.0,5000.0,,,,,no_deal,operating,https://ngf132.com/
+sovrenn,Sovrenn,Pitch #669,Technology,5,13,Stock discovery platform,100.0,1.0,10000.0,,,,,no_deal,operating,https://www.sovrenn.com/
+multibaggai,Multibagg.ai,Pitch #670,Technology,5,13,AI Stock research platform,50.0,2.0,2500.0,50.0,1.0,5000.0,,deal,operating,https://www.multibagg.ai/
+uprearbuild,UprearBuild,Pitch #671,Business Services,5,14,Pre-fabricated construction company,200.0,2.5,8000.0,100.0,2.0,5000.0,100.0,deal,operating,https://uprearbuild.com/
+paperpro,PaperPro,Pitch #672,Food,5,14,Milk Adulting Kit,100.0,5.0,2000.0,,,,,counter,operating,https://mlense.in/
+cosmohealth,Cosmohealth,Pitch #673,Health & Wellness,5,14,Emergency health services,100.0,4.0,2500.0,100.0,9.0,1111.111111,,deal,operating,https://cosmohealth.co/
+gullylabs,Gullylabs,Pitch #674,Fashion & Beauty,5,15,Hand crafted shoewear brand,100.0,0.5,20000.0,100.0,0.57,17543.85965,,deal,operating,https://gullylabs.com/
+twin,Twin,Pitch #675,Technology,5,15,AI powered clothes try-on platform,60.0,1.0,6000.0,80.0,2.0,4000.0,,deal,operating,
+rcxlight,RCXlight,Pitch #676,Technology,5,15,Digital fasade company,50.0,5.0,1000.0,10.0,5.0,200.0,40.0,deal,operating,https://rcxlight.com/
+awsum,Awsum,Pitch #677,Food,5,16,Packaged cakes brand,100.0,1.0,10000.0,100.0,1.33,7518.796992,,deal,operating,https://awsum.life/
+phitku,Phitku,Pitch #678,Fashion & Beauty,5,16,Alum based natural deodorants,180.0,1.0,18000.0,180.0,1.0,18000.0,,deal,operating,https://phitku.com/
+9dxrlabs,9DXRlabs,Pitch #679,Technology,5,16,VR based platform for schools,100.0,4.0,2500.0,,,,,no_deal,operating,https://www.9dxrlabs.com/
+pureflow,Pureflow,Pitch #680,Health & Wellness,5,17,Nasal strip brand,100.0,3.33,3003.003003,200.0,20.0,1000.0,,deal,operating,https://www.pureflowtape.com/
+getsnappy,Getsnappy,Pitch #681,Health & Wellness,5,17,Body adhesive brand,60.0,5.0,1200.0,,,,,no_deal,operating,https://getsnappy.in/
+awayddings,Awayddings,Pitch #682,Lifestyle,5,17,Designation wedding planners,200.0,5.0,4000.0,100.0,10.0,1000.0,100.0,deal,operating,https://www.awayddings.com/
+urbanwipe,Urbanwipe,Pitch #683,Lifestyle,5,18,Acid free home cleaning solutions,90.0,2.0,4500.0,200.0,10.0,2000.0,,deal,operating,https://urbanwipe.in/
+antinorm,Antinorm,Pitch #684,Fashion & Beauty,5,18,All in one beauty brand,103.0,1.0,10300.0,103.0,1.0,10300.0,,deal,operating,https://antinorm.co/
+sepoyco,Sepoy&co,Pitch #685,Food,5,18,Premium mixer brand,300.0,2.0,15000.0,,,,,no_deal,operating,https://sepoyandco.com/
+bonkerscorner,Bonkerscorner,Pitch #686,Fashion & Beauty,5,19,Unisex streetwear brand,150.0,0.5,30000.0,150.0,0.5,30000.0,,deal,operating,https://www.bonkerscorner.com/
+bubbleme,Bubbleme,Pitch #687,Health & Wellness,5,19,Magnesium driven wellness brand,50.0,1.67,2994.011976,,,,,no_deal,operating,https://bubbleme.in/
+outlive,Outlive,Pitch #688,Health & Wellness,5,19,Fasting guidance program,100.0,4.0,2500.0,,,,,no_deal,operating,https://getoutlive.in/
+metadrive,Metadrive,Pitch #689,Entertainment,5,20,Motion based driving platform,90.0,1.0,9000.0,,,,,no_deal,operating,https://metadrive.in/
+sparshbrush,Sparshbrush,Pitch #690,Pets,5,20,Automatic grooming brushes for cattle,20.0,1.0,2000.0,20.0,1.0,2000.0,,deal,operating,https://sparshbrush.com/
+sheshaayurveda,SheshaAyurveda,Pitch #691,Fashion & Beauty,5,20,Ayurvedic beauty and hair care brand,100.0,1.5,6666.666667,200.0,8.0,2500.0,,deal,operating,https://sheshaayurveda.com/
+cookiecartel,Cookiecartel,Pitch #692,Food,5,21,Baked homemade cookies brand,75.0,5.0,1500.0,80.0,12.0,666.6666667,,deal,operating,https://cookiecartel.in/
+avialitewings,AviaLitewings,Pitch #693,Automotive,5,21,Gyrocopter and aircraft company,100.0,1.0,10000.0,,,,,no_deal,operating,https://avialitewings.com/
+aabo,Aabo,Pitch #694,Fitness & Sports,5,21,Smart wellness tracking ring,150.0,1.0,15000.0,,,,,no_deal,operating,https://aabo.in/
+krvvy,Krvvy,Pitch #695,Fashion & Beauty,5,22,Women's innerwear and shapewear brand,120.0,2.0,6000.0,120.0,3.0,4000.0,,deal,operating,https://krvvy.com/
+invogue,Invogue,Pitch #696,Fashion & Beauty,5,22,Women's shapewear brand,50.0,1.25,4000.0,200.0,15.0,1333.333333,,deal,operating,https://invogue.shop/
+taashacraft,Taashacraft,Pitch #697,Fashion & Beauty,5,23,Handcrafted jewelry and bangles,75.0,5.0,1500.0,75.0,5.0,1500.0,,deal,operating,https://taashacraft.com/
+mishmashnaturals,MishmashNaturals,Pitch #698,Education,5,23,Ayurvedic Kids makeup brand,50.0,2.0,2500.0,,,,,no_deal,operating,https://www.mishmashnaturals.com/
+indianschoolofcalisthenics,IndianSchoolOfCalisthenics,Pitch #699,Fitness & Sports,5,23,Calisthenics training institute,75.0,5.0,1500.0,,,,,no_deal,operating,https://indianschoolofcalisthenics.com/
+wholeleaf,Wholeleaf,Pitch #700,Health & Wellness,5,24,Cannibis wellness brand,50.0,2.1,2380.952381,150.0,7.5,2000.0,,deal,operating,https://www.wholeleaf.in/
+mankomb,Mankomb,Pitch #701,Clean Tech,5,24,Wet waste to soil converter,200.0,1.5,13333.33333,,,,,no_deal,operating,https://www.mankomb.com/
+madrasikaapihouse,MadrasiKaapihouse,Pitch #702,Food,5,24,Coffee brand,75.0,5.0,1500.0,,,,,no_deal,operating,https://madrasi.in/
+soundverse,Soundverse,Pitch #703,Technology,5,25,AI based music generator,135.0,1.5,9000.0,135.0,5.0,2700.0,,deal,operating,https://www.soundverse.ai/
+kilrr,Kilrr,Pitch #704,Food,5,25,Marinades and spices brand,100.0,1.0,10000.0,100.0,1.06,9433.962264,,deal,operating,https://kilrr.com/
+offline,Offline,Pitch #705,Lifestyle,5,25,Offline social meetup platform,50.0,5.0,1000.0,,,,,no_deal,operating,https://www.thehappyhour.in/
+pandasbox,PandasBox,Pitch #706,Education,5,26,Devotional toys brand,80.0,2.0,4000.0,120.0,12.0,1000.0,,deal,operating,https://pandasbox.in/
+thebindiproject,TheBindiProject,Pitch #707,Fashion & Beauty,5,26,Hand-crafted bindi brand,50.0,10.0,500.0,,,,,no_deal,operating,https://www.thebindiproject.in/
+voxturnai,VoxturnAI,Pitch #708,Technology,5,26,AI powered sales agent,100.0,10.0,1000.0,,,,,no_deal,operating,https://voxturn.ai/
+mywonder,MyWonder,Pitch #709,Technology,5,27,AI powered learning companion,80.0,1.0,8000.0,,,,,no_deal,operating,https://mywonder.in/
+cotopay,Cotopay,Pitch #710,Technology,5,27,UPI based expense management,50.0,1.0,5000.0,75.0,2.0,3750.0,,deal,operating,https://www.cotopay.in/
+localallnaturalsoda,LocalAllNaturalSoda,Pitch #711,Food,5,27,Farm to bottle beverage brand,50.0,2.0,2500.0,,,,,counter,operating,https://localallnaturalsoda.com/
+thebingetown,TheBingeTown,Pitch #712,Entertainment,5,28,Private theatre for celebrations,200.0,2.0,10000.0,100.0,2.5,4000.0,100.0,deal,operating,https://thebingetown.com/
+propftx,PropFTX,Pitch #713,Business Services,5,28,Fractional real estate investments,100.0,1.5,6666.666667,,,,,no_deal,operating,
+eight-times-eight,Eight times eight,Pitch #714,Fitness & Sports,5,28,Chess classes,50.0,5.0,1000.0,,,,,no_deal,operating,
+warrior-world,Warrior world,Pitch #715,Others,5,29,Indian army inspired apparel brand,75.0,1.0,7500.0,75.0,1.0,7500.0,,deal,operating,
+currently,Currently,Pitch #716,Technology,5,29,Real time activity sharing app,120.0,1.0,12000.0,,,,,no_deal,operating,
+anjani-books,Anjani books,Pitch #717,Technology,5,29,Online bookstore,10.0,10.0,100.0,,,,,no_deal,operating,
+booon,Booon,Pitch #718,Others,5,30,Curated fashion quick commerce platform,100.0,2.0,5000.0,,,,,no_deal,operating,
+memeraki,MeMeraki,Pitch #719,Technology,5,30,Culture tech platform for indian arts,50.0,1.67,2994.011976,100.0,4.0,2500.0,,deal,operating,
+3-sisters,3 Sisters,Pitch #720,Food,5,30,Non alcoholic beverages brand,300.0,2.5,12000.0,,,,,no_deal,operating,
+artociti,Artociti,Pitch #721,Others,5,31,Relief mural home decor brand,100.0,3.0,3333.333333,100.0,7.5,1333.333333,,deal,operating,
+kreo,Kreo,Pitch #722,Fitness & Sports,5,31,Gaming peripherals brand,200.0,1.0,20000.0,100.0,1.0,10000.0,100.0,deal,operating,
+rosada,Rosada,Pitch #723,Fashion & Beauty,5,31,Customised kids bags,125.0,4.0,3125.0,125.0,5.0,2500.0,,deal,operating,
+baby-works-by-swapnil,Baby works by Swapnil,Pitch #724,Fashion & Beauty,5,32,Baby jewellery brand,60.0,4.0,1500.0,60.0,6.0,1000.0,,deal,operating,
+gramiyaa,Gramiyaa,Pitch #725,Others,5,32,Wood cold pressed oils,140.0,1.0,14000.0,,,,,no_deal,operating,
+mama-nourish,Mama nourish,Pitch #726,Food,5,32,Nutrious energy bars,60.0,1.5,4000.0,200.0,20.0,1000.0,,deal,operating,
+kelvin6k,Kelvin6k,Pitch #727,Others,5,33,Robotic construction company,100.0,1.33,7518.796992,100.0,2.86,3496.503497,,deal,operating,
+ana-apparels,ANA apparels,Pitch #728,Fashion & Beauty,5,33,"Abayas, naquabs and dupatta brand",80.0,4.0,2000.0,,,,,no_deal,operating,
+ezpac,EzPac,Pitch #729,Others,5,33,Smart packaging solutions,250.0,5.0,5000.0,,,,,no_deal,operating,
+gappu,Gappu,Pitch #730,Others,5,34,Percussion music instruments,30.0,1.0,3000.0,10.0,3.0,333.3333333,20.0,deal,operating,
+mister-veg,Mister Veg,Pitch #731,Food,5,34,Plant based meat brand,200.0,2.5,8000.0,,,,,no_deal,operating,
+saras,Saras,Pitch #732,Others,5,34,Stock trading recommendations app,70.0,2.0,3500.0,,,,,no_deal,operating,
+speechgears,Speechgears,Pitch #733,Others,5,35,Therapeutic solutions for children with special needs,200.0,3.0,6666.666667,,,,,no_deal,operating,
+heizen,Heizen,Pitch #734,Technology,5,35,AI powered software development firm,90.0,1.0,9000.0,90.0,2.0,4500.0,,deal,operating,
+pukaarai,Pukaar.ai,Pitch #735,Technology,5,35,AI powered parenting app,49.0,1.5,3266.666667,,,,,no_deal,operating,
+upsnac,Upsnac,Pitch #736,Food,5,36,Wellness coffee brand,100.0,2.0,5000.0,,,,,no_deal,operating,
+kotson-mattresses,Kotson mattresses,Pitch #737,Others,5,36,Organic latex mattress brand,150.0,10.0,1500.0,,,,,no_deal,operating,
+kalakrit,Kalakrit,Pitch #738,Technology,5,36,AI based content localisation platform,100.0,10.0,1000.0,,,,,no_deal,operating,
+svs-food,SVS food,Pitch #739,Food,5,36,Vegetarian qsr food chain,300.0,5.0,6000.0,,,,,no_deal,operating,
+be-clinical,Be Clinical,Pitch #740,Fashion & Beauty,5,37,Skincare brand,75.0,1.0,7500.0,,,,,no_deal,operating,
+misfits,Misfits,Pitch #741,Others,5,37,Hobby and meetup club,100.0,1.25,8000.0,100.0,3.0,3333.333333,,deal,operating,
+krimmy-thickshakes,Krimmy thickshakes,Pitch #742,Food,5,37,Guilt-free shakes,125.0,5.0,2500.0,,,,,no_deal,operating,
+curry-it,Curry it,Pitch #743,Food,5,38,Instant curries and paste brand,60.0,1.0,6000.0,150.0,3.3,4545.454545,,deal,operating,
+dubproai,Dubpro.ai,Pitch #744,Technology,5,38,AI-powered dubbing platform,125.0,5.0,2500.0,,,,,no_deal,operating,
+boingg,Boingg,Pitch #745,Others,5,38,Custom kids furniture brand,200.0,5.0,4000.0,,,,,no_deal,operating,
+pragyan-child-development-centers,Pragyan child development centers,Pitch #746,Others,5,39,Pediatric therapy services for children,100.0,5.0,2000.0,100.0,5.0,2000.0,,deal,operating,
+sanchvi,Sanchvi,Pitch #747,Others,5,39,Exclusive rental wear,150.0,5.0,3000.0,,,,,no_deal,operating,
+trring,Trring,Pitch #748,Others,5,39,Bluetooth call mirroring devices,50.0,7.5,666.6666667,,,,,no_deal,operating,
+edinora,Edinora,Pitch #749,Food,5,40,Edible grade toothpaste brand,200.0,5.0,4000.0,200.0,10.0,2000.0,,deal,operating,
+rehabveda,Rehabveda,Pitch #750,Others,5,40,Home Neuro rehabilitation solution,100.0,2.5,4000.0,100.0,3.0,3333.333333,,deal,operating,
+freshpod,Freshpod,Pitch #751,Others,5,40,Helmet disinfectant device,200.0,6.0,3333.333333,,,,,no_deal,operating,
+modge,Modge,Pitch #752,Food,5,41,Vegetarian cakes and desserts brand,100.0,4.0,2500.0,100.0,9.0,1111.111111,,deal,operating,
+orbit-card,Orbit card,Pitch #753,Others,5,41,One tap smart card,50.0,1.0,5000.0,60.0,4.0,1500.0,,deal,operating,
+hobfit,Hobfit,Pitch #754,Fitness & Sports,5,41,Women focused fitness tracking app,75.0,1.5,5000.0,,,,,no_deal,operating,
+shichisoru,Shichisoru,Pitch #755,Others,5,42,Collectible characters,75.0,5.0,1500.0,35.0,10.0,350.0,40.0,deal,operating,
+rimigo,Rimigo,Pitch #756,Technology,5,42,AI generated iteneries platform,100.0,1.0,10000.0,100.0,1.5,6666.666667,,deal,operating,
+everaw-nutrition,Everaw nutrition,Pitch #757,Others,5,42,Fruit spread and snacks,100.0,8.0,1250.0,,,,,no_deal,operating,
+coro,Coro,Pitch #758,Others,5,43,Family first co-working hub,200.0,4.0,5000.0,,,,,no_deal,operating,
+luzo,Luzo,Pitch #759,Fashion & Beauty,5,43,Salon and Spa discovery app,100.0,1.0,10000.0,100.0,3.0,3333.333333,,deal,operating,
+f2-fintech,F2 Fintech,Pitch #760,Technology,5,43,AI powered digital lending platform,100.0,3.0,3333.333333,,,,,no_deal,operating,
+wellwith,Wellwith,Pitch #761,Others,5,44,Sea-buckthorn based wellness brand,150.0,1.25,12000.0,,,,,no_deal,operating,
+indian-hair-world,Indian Hair World,Pitch #762,Fashion & Beauty,5,44,Hair patches and extension brand,100.0,5.0,2000.0,,,,,no_deal,operating,
+awenest,Awenest,Pitch #763,Others,5,44,Clean home and personal care products,70.0,2.0,3500.0,70.0,5.0,1400.0,,deal,operating,
+hookd,HOOKd,Pitch #764,Food,5,45,Chicken chips brand,50.0,7.0,714.2857143,50.0,20.0,250.0,,deal,operating,
+littlecherrymom,Littlecherrymom,Pitch #765,Food,5,45,Nutritious snacks for kids,75.0,3.0,2500.0,,,,,no_deal,operating,
+stubb,Stubb,Pitch #766,Others,5,45,Portable ashtray brand,25.0,5.0,500.0,,,,,no_deal,operating,
+soilsens,SoilSens,Pitch #766,Others,5,45,Soil intelligence tools,50.0,1.0,5000.0,50.0,6.67,749.6251874,,deal,operating,
+flashoot,Flashoot,Pitch #767,Technology,5,46,Real time content creation platform,150.0,2.0,7500.0,,,,,no_deal,operating,
+nap-tap-go,Nap Tap Go,Pitch #768,Fitness & Sports,5,46,Japanese style capsule pod hotels,200.0,2.5,8000.0,,,,,no_deal,operating,
+blrpodscom,BlrPods.com,Pitch #769,Fitness & Sports,5,46,Japanese style capsule pod hotels,90.0,1.5,6000.0,,,,,no_deal,operating,
+nytarra,Nytarra,Pitch #770,Others,5,47,Home freshner brand,75.0,2.0,3750.0,,,,,no_deal,operating,
+bylx,BYLX,Pitch #771,Others,5,47,Archery equipment brand,50.0,2.0,2500.0,,,,,no_deal,operating,
+green-pista,Green pista,Pitch #772,Others,5,47,Marketplace for currency notes,100.0,2.0,5000.0,,,,,no_deal,operating,
+ctruh,CTRUH,Pitch #773,Technology,5,48,AI-powered XR commerce studio,100.0,1.2,8333.333333,100.0,2.4,4166.666667,,deal,operating,
+steampro,SteamPRO,Pitch #774,Others,5,48,Home steam and Sauna solution,100.0,2.0,5000.0,,,,,no_deal,operating,
+uptown,Uptown,Pitch #775,Others,5,48,Coliving and accomodation,75.0,3.0,2500.0,,,,,no_deal,operating,
+korinmi,KorinMi,Pitch #776,Fashion & Beauty,5,49,Korean hair and skincare brand,100.0,2.0,5000.0,,,,,no_deal,operating,
+dent-home,Dent @ home,Pitch #777,Others,5,49,At-home dental care brand,60.0,2.0,3000.0,,,,,no_deal,operating,
+marbleous,Marbleous,Pitch #778,Others,5,49,Marble based home decor brand,75.0,10.0,750.0,75.0,20.0,375.0,,deal,operating,
+fitkin,Fitkin,Pitch #779,Fashion & Beauty,5,50,Women's active wear brand,100.0,4.0,2500.0,100.0,11.0,909.0909091,,deal,operating,
+kind-fertility,Kind Fertility,Pitch #780,Others,5,50,At-home fertility testing kits,50.0,2.0,2500.0,,,,,no_deal,operating,
+namo-vardan,Namo vardan,Pitch #781,Others,5,50,Cow dung and urine collection devices,10.0,5.0,200.0,,,,,no_deal,operating,
+circato,Circato,Pitch #782,Others,5,51,Plastic waste based construction solutions,90.0,3.0,3000.0,90.0,10.0,900.0,,deal,operating,
+green-avartan,Green Avartan,Pitch #783,Others,5,51,Solid waste recycling company,100.0,5.0,2000.0,,,,,no_deal,operating,
+dharti-amrit,Dharti Amrit,Pitch #784,Others,5,51,Afforestation initiatives company,150.0,5.0,3000.0,,,,,no_deal,operating,
+two-words-away,Two Words Away,Pitch #785,Others,5,52,Private event platform,10.0,10.0,100.0,10.0,10.0,100.0,,deal,operating,
+floreal,Floreal,Pitch #786,Others,5,52,Crochet gifting brand,100.0,3.0,3333.333333,100.0,8.0,1250.0,,deal,operating,
+myperro,MyPerro,Pitch #787,Others,5,52,Smart pets gps and health tracker,60.0,8.0,750.0,,,,,no_deal,operating,
+peerx,PeerX,Pitch #787,Others,5,52,Student opportunities platform,12.0,10.0,120.0,,,,,no_deal,operating,
