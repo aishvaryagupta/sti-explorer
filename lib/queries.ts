@@ -213,3 +213,31 @@ export async function getDistinctSeasons(): Promise<number[]> {
     .from(companies);
   return rows.map((r) => r.season).sort((a, b) => a - b);
 }
+
+export async function getHeroStats(): Promise<{
+  totalPitches: number;
+  totalDeals: number;
+  totalSharks: number;
+  totalSeasons: number;
+}> {
+  const [pitchRow] = await db
+    .select({ total: count() })
+    .from(companies);
+  const [dealRow] = await db
+    .select({ total: count() })
+    .from(companies)
+    .where(eq(companies.status, "deal"));
+  const [sharkRow] = await db
+    .select({ total: count() })
+    .from(sharks);
+  const seasons = await db
+    .selectDistinct({ season: companies.season })
+    .from(companies);
+
+  return {
+    totalPitches: Number(pitchRow.total),
+    totalDeals: Number(dealRow.total),
+    totalSharks: Number(sharkRow.total),
+    totalSeasons: seasons.length,
+  };
+}

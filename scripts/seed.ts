@@ -32,14 +32,37 @@ async function seed() {
     fs.readFileSync(path.join(__dirname, "../data/sharks.json"), "utf-8")
   ) as { name: string; bio: string; deals: string[] }[];
 
+  // Map shark names to photo filenames (only sharks with photos in public/sharks/)
+  const sharkPhotos = new Set([
+    "Amit Jain",
+    "Ritesh Agarwal",
+    "Varun Dua",
+    "Vineeta Singh",
+    "Deepinder Goyal",
+    "Ghazal Alagh",
+    "Ashneer Grover",
+    "Viraj Bahl",
+    "Kanika Tekriwal",
+    "Peyush Bansal",
+    "Ronnie Screwvala",
+    "Namita Thapar",
+    "Anupam Mittal",
+    "Azhar Iqubal",
+    "Varun Alagh",
+    "Kunal Bahl",
+    "Aman Gupta",
+  ]);
+
   const sharkMap = new Map<string, number>();
   for (const shark of sharksData) {
+    const slug = makeSlug(shark.name);
     const [inserted] = await db
       .insert(sharks)
       .values({
-        slug: makeSlug(shark.name),
+        slug,
         name: shark.name,
         bio: shark.bio,
+        photoUrl: sharkPhotos.has(shark.name) ? `/sharks/${slug}.jpeg` : null,
       })
       .returning({ id: sharks.id });
     sharkMap.set(shark.name, inserted.id);

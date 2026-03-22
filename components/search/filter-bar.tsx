@@ -11,6 +11,9 @@ type FilterBarProps = {
   onStatusChange: (status: string | null) => void;
 };
 
+const selectClasses =
+  "rounded-xl border border-[var(--border)] bg-[var(--surface)] px-3 py-2.5 text-sm text-[var(--foreground)] focus:border-accent-600 focus:outline-none focus:ring-2 focus:ring-accent-600/20 transition-[border-color,box-shadow] duration-150 ease-[var(--ease-out)]";
+
 export function FilterBar({
   seasons,
   sectors,
@@ -22,13 +25,13 @@ export function FilterBar({
   onStatusChange,
 }: FilterBarProps) {
   return (
-    <div className="flex flex-wrap items-center gap-3">
+    <div className="flex flex-wrap items-center gap-2.5">
       <select
         value={selectedSeason ?? ""}
         onChange={(e) =>
           onSeasonChange(e.target.value ? Number(e.target.value) : null)
         }
-        className="rounded-lg border border-gray-300 dark:border-gray-700 bg-white dark:bg-gray-900 px-3 py-2 text-sm text-gray-900 dark:text-gray-100 focus:border-brand-500 focus:outline-none focus:ring-1 focus:ring-brand-500"
+        className={selectClasses}
       >
         <option value="">All Seasons</option>
         {seasons.map((s) => (
@@ -41,7 +44,7 @@ export function FilterBar({
       <select
         value={selectedSector ?? ""}
         onChange={(e) => onSectorChange(e.target.value || null)}
-        className="rounded-lg border border-gray-300 dark:border-gray-700 bg-white dark:bg-gray-900 px-3 py-2 text-sm text-gray-900 dark:text-gray-100 focus:border-brand-500 focus:outline-none focus:ring-1 focus:ring-brand-500"
+        className={selectClasses}
       >
         <option value="">All Sectors</option>
         {sectors.map((s) => (
@@ -54,7 +57,7 @@ export function FilterBar({
       <select
         value={selectedStatus ?? ""}
         onChange={(e) => onStatusChange(e.target.value || null)}
-        className="rounded-lg border border-gray-300 dark:border-gray-700 bg-white dark:bg-gray-900 px-3 py-2 text-sm text-gray-900 dark:text-gray-100 focus:border-brand-500 focus:outline-none focus:ring-1 focus:ring-brand-500"
+        className={selectClasses}
       >
         <option value="">All Statuses</option>
         <option value="deal">Deal</option>

@@ -12,11 +12,16 @@ export default async function SharksPage() {
   const sharks = await getAllSharks();
 
   return (
-    <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
-      <h1 className="text-3xl font-bold text-gray-900 dark:text-gray-100 mb-8">
-        All Sharks
-      </h1>
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+    <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8">
+      <div className="mb-10 max-w-xl animate-fade-in-up">
+        <h1 className="text-3xl font-bold tracking-tight text-[var(--foreground)] text-balance">
+          All Sharks
+        </h1>
+        <p className="mt-2 text-[var(--muted)] text-sm leading-relaxed text-pretty">
+          {sharks.length} investors. Their deal counts, average equity, and top sectors.
+        </p>
+      </div>
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 stagger-children">
         {sharks.map((shark) => (
           <SharkCard key={shark.id} shark={shark} />
         ))}
