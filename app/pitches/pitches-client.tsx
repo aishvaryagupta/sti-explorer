@@ -34,7 +34,7 @@ export function PitchesClient({
 
   return (
     <div>
-      <div className="flex flex-col sm:flex-row gap-4 mb-8">
+      <div className="flex flex-col sm:flex-row gap-3 mb-8">
         <div className="flex-1">
           <SearchBar items={initialPitches} onResults={setSearchResults} />
         </div>
@@ -50,20 +50,28 @@ export function PitchesClient({
         />
       </div>
 
-      <p className="text-sm text-gray-500 dark:text-gray-400 mb-4">
-        {filtered.length} pitch{filtered.length !== 1 ? "es" : ""}
+      <p className="text-xs font-mono text-[var(--muted)] mb-5 tabular-nums">
+        {filtered.length} result{filtered.length !== 1 ? "s" : ""}
       </p>
 
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-4 stagger-children">
         {filtered.map((pitch) => (
           <PitchCard key={pitch.id} pitch={pitch} />
         ))}
       </div>
 
       {filtered.length === 0 && (
-        <p className="text-center text-gray-500 dark:text-gray-400 py-12">
-          No pitches match your filters.
-        </p>
+        <div className="flex flex-col items-center justify-center py-20 text-center">
+          <div className="h-12 w-12 rounded-2xl bg-[var(--subtle)] flex items-center justify-center mb-4">
+            <svg className="h-6 w-6 text-[var(--muted)]" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
+              <path strokeLinecap="round" strokeLinejoin="round" d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.607 10.607z" />
+            </svg>
+          </div>
+          <p className="text-sm font-medium text-[var(--foreground)]">No pitches found</p>
+          <p className="mt-1 text-xs text-[var(--muted)] text-pretty">
+            Try adjusting your search or filters
+          </p>
+        </div>
       )}
     </div>
   );
