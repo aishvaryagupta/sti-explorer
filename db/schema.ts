@@ -1,4 +1,17 @@
-import { sqliteTable, text, integer, real, uniqueIndex } from "drizzle-orm/sqlite-core";
+import { sqliteTable, text, integer, real, uniqueIndex, primaryKey } from "drizzle-orm/sqlite-core";
+
+export const episodes = sqliteTable(
+  "episodes",
+  {
+    id: integer("id").primaryKey({ autoIncrement: true }),
+    season: integer("season").notNull(),
+    episode: integer("episode").notNull(),
+    sonyLivUrl: text("sony_liv_url"),
+  },
+  (table) => [
+    uniqueIndex("episodes_season_episode_idx").on(table.season, table.episode),
+  ]
+);
 
 export const companies = sqliteTable("companies", {
   id: integer("id").primaryKey({ autoIncrement: true }),

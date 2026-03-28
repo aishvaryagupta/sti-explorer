@@ -14,18 +14,19 @@ export function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-[1fr_auto] gap-8 items-start">
           <div>
             <div className="flex items-center gap-2.5 mb-3">
-              <span className="flex h-7 w-7 items-center justify-center rounded-md bg-accent-700 text-white text-xs font-bold tracking-tight">
+              <span className="flex h-7 w-7 items-center justify-center rounded-md bg-accent-600 text-white text-xs font-bold tracking-tight">
                 ST
               </span>
-              <span className="text-sm font-semibold tracking-tight text-[var(--foreground)]">
-                Explorer
+              <span className="text-sm font-bold tracking-tight text-[var(--foreground)]">
+                Shark Tank
+                <span className="text-gold-500 dark:text-gold-400 ml-1">India</span>
               </span>
             </div>
             <p className="text-sm text-[var(--muted)] max-w-md leading-relaxed text-pretty">
-              Every pitch, every deal, every shark. The complete Shark Tank India database
-              for browsing, filtering, comparing, and analyzing all seasons.
+              The ultimate Shark Tank India database — every pitch, every deal,
+              every valuation across all seasons. Built for fans, founders, and the curious.
             </p>
-            <p className="text-xs text-stone-400 dark:text-stone-600 mt-3">
+            <p className="text-xs text-slate-400 dark:text-slate-600 mt-3">
               Data sourced from Kaggle. Not affiliated with Sony or Shark Tank India.
             </p>
           </div>

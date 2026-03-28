@@ -13,7 +13,7 @@ export function PitchCard({ pitch }: { pitch: Company }) {
           </span>
           <span
             className={cn(
-              "px-2.5 py-0.5 rounded-full text-xs font-semibold tracking-wide",
+              "px-2.5 py-0.5 rounded-full text-xs font-bold uppercase tracking-wider",
               pitch.status === "deal"
                 ? "bg-deal-light text-deal dark:bg-deal-dark/20 dark:text-emerald-400"
                 : "bg-nodeal-light text-nodeal dark:bg-nodeal-dark/20 dark:text-red-400"
@@ -22,7 +22,7 @@ export function PitchCard({ pitch }: { pitch: Company }) {
             {pitch.status === "deal" ? "Deal" : "No Deal"}
           </span>
         </div>
-        <h3 className="text-base font-semibold text-[var(--foreground)] group-hover:text-accent-700 dark:group-hover:text-accent-500 transition-colors duration-150">
+        <h3 className="text-base font-bold text-[var(--foreground)] group-hover:text-accent-600 dark:group-hover:text-accent-500 transition-colors duration-150">
           {pitch.name}
         </h3>
         <p className="text-sm text-[var(--muted)] mt-0.5">
@@ -39,7 +39,7 @@ export function PitchCard({ pitch }: { pitch: Company }) {
           <span>{formatEquity(pitch.askEquity)} eq</span>
         </div>
         {pitch.status === "deal" && pitch.dealAmount && (
-          <div className="mt-1.5 flex items-center gap-4 text-xs font-mono text-deal dark:text-emerald-400 tabular-nums">
+          <div className="mt-1.5 flex items-center gap-4 text-xs font-mono font-semibold text-deal dark:text-emerald-400 tabular-nums">
             <span>Deal {formatAmount(pitch.dealAmount)}</span>
             <span className="opacity-40">/</span>
             <span>{formatEquity(pitch.dealEquity)} eq</span>

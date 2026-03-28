@@ -21,16 +21,16 @@ export function SharkCard({ shark }: { shark: SharkWithStats }) {
               className="h-12 w-12 shrink-0 rounded-xl object-cover img-outline"
             />
           ) : (
-            <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-accent-100 dark:bg-accent-900/30 text-sm font-bold text-accent-700 dark:text-accent-500">
+            <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-accent-100 dark:bg-accent-900/30 text-sm font-bold text-accent-600 dark:text-accent-500">
               {initials}
             </div>
           )}
           <div className="min-w-0">
-            <h3 className="text-base font-semibold text-[var(--foreground)] group-hover:text-accent-700 dark:group-hover:text-accent-500 transition-colors duration-150 truncate">
+            <h3 className="text-base font-bold text-[var(--foreground)] group-hover:text-accent-600 dark:group-hover:text-accent-500 transition-colors duration-150 truncate">
               {shark.name}
             </h3>
             <div className="flex items-center gap-3 mt-0.5 text-xs font-mono text-[var(--muted)] tabular-nums">
-              <span>{shark.totalDeals} deals</span>
+              <span className="text-gold-600 dark:text-gold-400 font-semibold">{shark.totalDeals} deals</span>
               {shark.avgEquity !== null && (
                 <>
                   <span className="text-[var(--border)]">/</span>

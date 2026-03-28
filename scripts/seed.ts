@@ -4,7 +4,7 @@ import { parse } from "csv-parse/sync";
 import fs from "fs";
 import path from "path";
 import slugify from "slugify";
-import { companies, sharks, dealSharks } from "../db/schema";
+import { companies, sharks, dealSharks, episodes } from "../db/schema";
 
 const client = createClient({
   url: process.env.TURSO_DATABASE_URL!,
@@ -25,6 +25,7 @@ async function seed() {
   await db.delete(dealSharks);
   await db.delete(companies);
   await db.delete(sharks);
+  await db.delete(episodes);
 
   // Seed sharks
   console.log("Seeding sharks...");
@@ -104,6 +105,24 @@ async function seed() {
     companyMap.set(row.company_name, inserted.id);
   }
   console.log(`  Inserted ${companyMap.size} companies`);
+
+  // Seed episodes from unique (season, episode) pairs in CSV
+  console.log("Seeding episodes...");
+  const episodeSet = new Set<string>();
+  for (const row of rows) {
+    const season = parseInt(row.season);
+    const episode = row.episode ? parseInt(row.episode) : 0;
+    if (episode > 0) {
+      episodeSet.add(`${season},${episode}`);
+    }
+  }
+  let episodeCount = 0;
+  for (const key of episodeSet) {
+    const [season, episode] = key.split(",").map(Number);
+    await db.insert(episodes).values({ season, episode, sonyLivUrl: null });
+    episodeCount++;
+  }
+  console.log(`  Inserted ${episodeCount} episodes`);
 
   // Seed deal_sharks junction table
   console.log("Seeding deal-shark relationships...");

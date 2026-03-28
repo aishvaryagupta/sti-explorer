@@ -28,7 +28,7 @@ export default function Error({
         )}
         <button
           onClick={reset}
-          className="inline-block mt-8 rounded-xl bg-accent-700 px-6 py-3 text-sm font-semibold text-white hover:bg-accent-800 transition-colors duration-150 btn-lift"
+          className="inline-block mt-8 rounded-xl bg-accent-600 px-6 py-3 text-sm font-semibold text-white hover:bg-accent-700 transition-colors duration-150 btn-lift"
         >
           Try Again
         </button>
