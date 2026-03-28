@@ -1,12 +1,14 @@
 import type { InferSelectModel } from "drizzle-orm";
-import type { companies, sharks, dealSharks } from "@/db/schema";
+import type { companies, sharks, dealSharks, episodes } from "@/db/schema";
 
 export type Company = InferSelectModel<typeof companies>;
 export type Shark = InferSelectModel<typeof sharks>;
 export type DealShark = InferSelectModel<typeof dealSharks>;
+export type Episode = InferSelectModel<typeof episodes>;
 
 export type PitchWithSharks = Company & {
   sharks: Shark[];
+  sonyLivUrl: string | null;
 };
 
 export type SharkWithStats = Shark & {

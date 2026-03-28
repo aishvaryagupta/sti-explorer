@@ -1,5 +1,5 @@
 import { db } from "@/db";
-import { companies, sharks, dealSharks } from "@/db/schema";
+import { companies, sharks, dealSharks, episodes } from "@/db/schema";
 import { eq, and, desc, count, avg, sql } from "drizzle-orm";
 import type {
   Company,
@@ -52,9 +52,26 @@ export async function getPitchBySlug(
     .innerJoin(sharks, eq(dealSharks.sharkId, sharks.id))
     .where(eq(dealSharks.companyId, company.id));
 
+  // Look up the SonyLIV episode URL
+  let sonyLivUrl: string | null = null;
+  if (company.episode != null) {
+    const [ep] = await db
+      .select({ sonyLivUrl: episodes.sonyLivUrl })
+      .from(episodes)
+      .where(
+        and(
+          eq(episodes.season, company.season),
+          eq(episodes.episode, company.episode)
+        )
+      )
+      .limit(1);
+    sonyLivUrl = ep?.sonyLivUrl ?? null;
+  }
+
   return {
     ...company,
     sharks: companySharkRows.map((row) => row.shark),
+    sonyLivUrl,
   };
 }
 

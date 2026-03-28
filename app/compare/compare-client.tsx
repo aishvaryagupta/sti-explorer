@@ -134,7 +134,7 @@ export function CompareClient({ allPitches }: CompareClientProps) {
               {pitch.sharks.map((s) => (
                 <span
                   key={s.id}
-                  className="rounded-full bg-accent-100 dark:bg-accent-900/20 px-2.5 py-0.5 text-xs font-medium text-accent-700 dark:text-accent-500"
+                  className="rounded-full bg-accent-100 dark:bg-accent-900/20 px-2.5 py-0.5 text-xs font-medium text-accent-600 dark:text-accent-500"
                 >
                   {s.name}
                 </span>

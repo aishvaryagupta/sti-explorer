@@ -37,7 +37,7 @@ export default async function PitchDetailPage({ params }: Props) {
       <nav className="mb-8 animate-fade-in-up">
         <Link
           href="/pitches"
-          className="text-sm text-accent-700 dark:text-accent-500 hover:underline underline-offset-4"
+          className="text-sm text-accent-500 hover:underline underline-offset-4"
         >
           All Pitches
         </Link>
@@ -173,7 +173,7 @@ export default async function PitchDetailPage({ params }: Props) {
                 href={`/sharks/${shark.slug}`}
                 className="flex items-center gap-2.5 rounded-xl border border-[var(--border)] bg-[var(--surface)] px-4 py-2.5 hover:bg-[var(--subtle)] transition-colors duration-150 pressable"
               >
-                <div className="flex h-7 w-7 items-center justify-center rounded-lg bg-accent-100 dark:bg-accent-900/30 text-[10px] font-bold text-accent-700 dark:text-accent-500">
+                <div className="flex h-7 w-7 items-center justify-center rounded-lg bg-accent-100 dark:bg-accent-900/30 text-[10px] font-bold text-accent-600 dark:text-accent-500">
                   {shark.name
                     .split(" ")
                     .map((n) => n[0])
@@ -194,7 +194,7 @@ export default async function PitchDetailPage({ params }: Props) {
           href={pitch.website}
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex items-center gap-1.5 text-sm font-medium text-accent-700 dark:text-accent-500 hover:underline underline-offset-4"
+          className="inline-flex items-center gap-1.5 text-sm font-medium text-accent-500 hover:underline underline-offset-4"
         >
           Visit Website
           <svg className="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>

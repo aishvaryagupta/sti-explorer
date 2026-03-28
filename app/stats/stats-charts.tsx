@@ -17,12 +17,12 @@ import {
 import type { StatsData } from "@/lib/types";
 
 const COLORS = {
-  deal: "#15803d",
-  noDeal: "#b91c1c",
-  accent: "#0f766e",
-  accentLight: "#14b8a6",
-  muted: "#78716c",
-  border: "#e7e5e4",
+  deal: "#16a34a",
+  noDeal: "#dc2626",
+  accent: "#1565c0",
+  accentLight: "#fbbf24",
+  muted: "#64748b",
+  border: "#e2e8f0",
 };
 
 function ChartSection({
@@ -52,7 +52,7 @@ export function StatsCharts({ data }: { data: StatsData }) {
     <div className="space-y-6">
       {/* Row 1: Bar chart + Pie charts */}
       <div className="grid grid-cols-1 lg:grid-cols-[1.4fr_1fr] gap-6">
-        <ChartSection title="Deals by Sector" delay={0}>
+        <ChartSection title="Where Sharks Invest" delay={0}>
           <div className="h-[380px]">
             <ResponsiveContainer width="100%" height="100%">
               <BarChart data={data.dealsBySector}>
@@ -99,7 +99,7 @@ export function StatsCharts({ data }: { data: StatsData }) {
           </div>
         </ChartSection>
 
-        <ChartSection title="Deal Ratio by Season" delay={80}>
+        <ChartSection title="Deal vs No Deal by Season" delay={80}>
           <div className="grid grid-cols-2 gap-5">
             {data.dealRatioPerSeason.map((season) => {
               const total = season.deals + season.noDeals;
@@ -150,7 +150,7 @@ export function StatsCharts({ data }: { data: StatsData }) {
 
       {/* Row 2: Line chart + Top deals */}
       <div className="grid grid-cols-1 lg:grid-cols-[1fr_1.4fr] gap-6">
-        <ChartSection title="Avg Deal Valuation by Season" delay={160}>
+        <ChartSection title="Valuations Are Getting Bigger" delay={160}>
           <div className="h-[280px]">
             <ResponsiveContainer width="100%" height="100%">
               <LineChart data={data.avgValuationBySeason}>
@@ -204,7 +204,7 @@ export function StatsCharts({ data }: { data: StatsData }) {
         </ChartSection>
 
         {data.topDeals.length > 0 && (
-          <ChartSection title="Top 10 Deals by Valuation" delay={240}>
+          <ChartSection title="Biggest Cheques in the Tank" delay={240}>
             <div className="h-[280px]">
               <ResponsiveContainer width="100%" height="100%">
                 <BarChart

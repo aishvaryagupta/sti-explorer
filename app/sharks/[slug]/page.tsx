@@ -52,7 +52,7 @@ export default async function SharkProfilePage({ params }: Props) {
       <nav className="mb-8 animate-fade-in-up">
         <Link
           href="/sharks"
-          className="text-sm text-accent-700 dark:text-accent-500 hover:underline underline-offset-4"
+          className="text-sm text-accent-500 hover:underline underline-offset-4"
         >
           All Sharks
         </Link>
@@ -69,7 +69,7 @@ export default async function SharkProfilePage({ params }: Props) {
             className="h-[72px] w-[72px] shrink-0 rounded-2xl object-cover img-outline"
           />
         ) : (
-          <div className="flex h-[72px] w-[72px] shrink-0 items-center justify-center rounded-2xl bg-accent-100 dark:bg-accent-900/30 text-2xl font-bold text-accent-700 dark:text-accent-500">
+          <div className="flex h-[72px] w-[72px] shrink-0 items-center justify-center rounded-2xl bg-accent-100 dark:bg-accent-900/30 text-2xl font-bold text-accent-600 dark:text-accent-500">
             {initials}
           </div>
         )}
@@ -110,7 +110,7 @@ export default async function SharkProfilePage({ params }: Props) {
             {shark.sectors.map((sector) => (
               <span
                 key={sector}
-                className="rounded-full bg-accent-100 dark:bg-accent-900/20 px-3 py-1 text-sm text-accent-700 dark:text-accent-500"
+                className="rounded-full bg-accent-100 dark:bg-accent-900/20 px-3 py-1 text-sm text-accent-600 dark:text-accent-500"
               >
                 {sector}
               </span>

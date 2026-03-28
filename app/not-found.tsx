@@ -7,15 +7,15 @@ export default function NotFound() {
         <p className="text-7xl font-bold font-mono tracking-tighter text-[var(--border)]">
           404
         </p>
-        <h1 className="mt-4 text-xl font-semibold text-[var(--foreground)] text-balance">
+        <h1 className="mt-4 text-xl font-bold text-[var(--foreground)] text-balance">
           Page not found
         </h1>
         <p className="mt-2 text-sm text-[var(--muted)] max-w-sm mx-auto leading-relaxed text-pretty">
-          This pitch doesn&apos;t exist — even the sharks passed on it.
+          This pitch doesn&apos;t exist — even the Sharks passed on it.
         </p>
         <Link
           href="/"
-          className="inline-block mt-8 rounded-xl bg-accent-700 px-6 py-3 text-sm font-semibold text-white hover:bg-accent-800 transition-colors duration-150 btn-lift"
+          className="inline-block mt-8 rounded-xl bg-accent-600 px-6 py-3 text-sm font-semibold text-white hover:bg-accent-700 transition-colors duration-150 btn-lift"
         >
           Back to Home
         </Link>

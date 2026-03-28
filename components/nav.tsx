@@ -25,11 +25,12 @@ export function Nav() {
             href="/"
             className="flex items-center gap-2.5 group"
           >
-            <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-accent-700 text-white text-sm font-bold tracking-tight">
+            <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-accent-600 text-white text-sm font-bold tracking-tight">
               ST
             </span>
-            <span className="text-lg font-semibold tracking-tight text-[var(--foreground)]">
-              Explorer
+            <span className="text-lg font-bold tracking-tight text-[var(--foreground)]">
+              Shark Tank
+              <span className="text-gold-500 dark:text-gold-400 ml-1">India</span>
             </span>
           </Link>
 
@@ -44,13 +45,13 @@ export function Nav() {
                   className={cn(
                     "relative rounded-lg px-3 py-2 text-sm font-medium transition-colors duration-150",
                     active
-                      ? "text-accent-700 dark:text-accent-500"
+                      ? "text-accent-600 dark:text-accent-500"
                       : "text-[var(--muted)] hover:text-[var(--foreground)] hover:bg-[var(--subtle)]"
                   )}
                 >
                   {link.label}
                   {active && (
-                    <span className="absolute inset-x-3 -bottom-[calc(0.5rem+1px)] h-0.5 rounded-full bg-accent-700 dark:bg-accent-500" />
+                    <span className="absolute inset-x-3 -bottom-[calc(0.5rem+1px)] h-0.5 rounded-full bg-accent-600 dark:bg-gold-400" />
                   )}
                 </Link>
               );
@@ -106,7 +107,7 @@ export function Nav() {
                   className={cn(
                     "block rounded-lg px-3 py-2.5 text-sm font-medium transition-[colors,opacity,transform] duration-200",
                     active
-                      ? "bg-accent-50 text-accent-700 dark:bg-accent-900/20 dark:text-accent-500"
+                      ? "bg-accent-50 text-accent-600 dark:bg-accent-900/20 dark:text-accent-500"
                       : "text-[var(--muted)] hover:bg-[var(--subtle)] hover:text-[var(--foreground)]",
                     mobileOpen
                       ? "opacity-100 translate-y-0"
