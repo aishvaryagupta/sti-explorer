@@ -218,3 +218,8 @@ html {
   outline-color: rgba(255, 255, 255, 0.06);
 }
 
+/* Hero blend — seamless transition from underwater image to page */
+.hero-blend-bg {
+  background: linear-gradient(to bottom, #020a14 0%, var(--background) 100%);
+}
+
